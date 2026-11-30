@@ -1,5 +1,5 @@
-// 商品数据（本地后台导出 2026/11/26 23:00:41）
-window.PRODUCTS_VERSION="20261126230041";
+// 商品数据（本地后台导出 2026/11/30 11:37:03）
+window.PRODUCTS_VERSION="20261130113703";
 window.PRODUCTS = [
  {
   "id": 2,
@@ -1070,14 +1070,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【100p+15】25.3+5-11",
-    "price": 15,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/013_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【82p+28】24.5-12",
-    "price": 15,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/013_s02.webp",
     "hasImg": false,
     "showImg": false
@@ -1423,28 +1423,28 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1073p】A款25.04-24.06",
-    "price": 13,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/021_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1312p】A款24.03-06",
-    "price": 15,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/021_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【521p】B款",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/021_s03_20261126-202112-451-1.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【80】C款白厄单人",
-    "price": 8,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/021_s04_20261126-202155-979-2.webp",
     "hasImg": true,
     "showImg": true
@@ -1893,7 +1893,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "默认款（详情咨询）",
-    "price": 20,
+    "price": 19,
     "img": "",
     "hasImg": false,
     "showImg": false
@@ -2158,20 +2158,34 @@ window.PRODUCTS = [
   ],
   "specs": [
    {
+    "name": "【395p+11】仇远",
+    "price": 10,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s01_20261130-110507-480-1.webp",
+    "hasImg": true,
+    "isNew": true
+   },
+   {
+    "name": "【652p】景燃",
+    "price": 12,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s02_20261130-110648-284-2.webp",
+    "hasImg": true,
+    "isNew": true
+   },
+   {
     "name": "颜色:【9月新736+7】布兰特",
     "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s02.webp",
     "hasImg": true,
     "showImg": true,
-    "isNew": true
+    "isNew": false
    },
    {
     "name": "颜色:【9月新332+3】伤痕",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s01.webp",
     "hasImg": true,
     "showImg": true,
-    "isNew": true
+    "isNew": false
    },
    {
     "name": "颜色:【4月新393+3】bl男漂泊",
@@ -2237,7 +2251,8 @@ window.PRODUCTS = [
     "showImg": true
    }
   ],
-  "isNew": false
+  "isNew": true,
+  "isDefaultSpec": false
  },
  {
   "id": 34,
@@ -2261,7 +2276,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "默认款（详情咨询）",
-    "price": 18,
+    "price": 16,
     "img": "",
     "hasImg": false,
     "showImg": false
@@ -2421,23 +2436,23 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【170】A款21.09-25.08",
-    "price": 20,
-    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/036_s01.webp",
-    "hasImg": false,
+    "price": 19,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/036_s01_20261130-113426-484-21.webp",
+    "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【82p+28】B款无声24.5-12",
-    "price": 15,
-    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/036_s02.webp",
-    "hasImg": false,
+    "price": 10,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/036_s03_20261130-113357-545-20.webp",
+    "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【100p+15】B款25.3+5-11",
-    "price": 15,
-    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/036_s03.webp",
-    "hasImg": false,
+    "price": 10,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/036_s03_20261130-113357-545-20.webp",
+    "hasImg": true,
     "showImg": false
    }
   ],
@@ -2785,8 +2800,9 @@ window.PRODUCTS = [
   "detail": "合集\n！详细介绍请左滑看图文！写的很清楚！拍下默认已看！\n！全部按赞助日期打包便宜出，喜欢这个画风的拍！\n！特别注意：人物都是随机混合的！不支持拍封面某单一人物！不支持拍封面某单一人物！\n其他类似画师可见主页画师分类下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
   "price": 14,
   "cat": "画师包",
-  "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/041_m01.webp",
+  "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/041_m09_20261130-112036-582-9.webp",
   "images": [
+   "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/041_m09_20261130-112036-582-9.webp",
    "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/041_m01.webp",
    "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/041_m02.webp",
    "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/041_m03.webp",
@@ -2798,22 +2814,30 @@ window.PRODUCTS = [
   ],
   "specs": [
    {
+    "name": "颜色:【1523p】F款25.09-11",
+    "price": 15,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/041_s01_20261130-112044-130-10.webp",
+    "hasImg": true,
+    "isNew": true
+   },
+   {
     "name": "颜色:【1404p】F款25.05-06",
-    "price": 16,
-    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/041_s01.webp",
-    "hasImg": false,
+    "price": 14,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/041_s01_20261130-112021-114-8.webp",
+    "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【1192p】F款25.07-08",
-    "price": 14,
-    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/041_s02.webp",
-    "hasImg": false,
+    "price": 12,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/041_s01_20261130-112021-114-8.webp",
+    "hasImg": true,
     "showImg": false
    }
   ],
-  "isNew": false,
-  "specImgsOn": false
+  "isNew": true,
+  "specImgsOn": true,
+  "isDefaultSpec": true
  },
  {
   "id": 42,
@@ -2822,8 +2846,9 @@ window.PRODUCTS = [
   "detail": "合集\n！详细介绍请左滑看图文！写的很清楚！\n拍下默认已看！\n！特别注意：人物都是随机混合的！不支持拍封面某单一人物！不支持拍封面某单一人物！\n！按赞助日期打包便宜出，喜欢这个画风的拍！\n其他类似画师可见主页画师分类下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
   "price": 12,
   "cat": "画师包",
-  "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/042_m01.webp",
+  "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/042_m09_20261130-110906-950-3.webp",
   "images": [
+   "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_m09_20261130-110906-950-3.webp",
    "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_m01.webp",
    "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_m02.webp",
    "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_m03.webp",
@@ -2835,29 +2860,37 @@ window.PRODUCTS = [
   ],
   "specs": [
    {
-    "name": "颜色:【841】B款24.11-12",
-    "price": 12,
-    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_s01.webp",
-    "hasImg": false,
+    "name": "【2081p】B款25.4-12",
+    "price": 19,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_s01_20261130-111102-440-5.webp",
+    "hasImg": true,
+    "isNew": true
+   },
+   {
+    "name": "颜色:【1316】B款25.02-04",
+    "price": 13,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_s02_20261130-111043-835-4.webp",
+    "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【1103】B款24.12-25.1",
-    "price": 14,
-    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_s02.webp",
-    "hasImg": false,
+    "price": 12,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_s02_20261130-111043-835-4.webp",
+    "hasImg": true,
     "showImg": false
    },
    {
-    "name": "颜色:【1316】B款25.02-04",
-    "price": 16,
-    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_s03.webp",
-    "hasImg": false,
+    "name": "颜色:【841】B款24.11-12",
+    "price": 9,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/042_s02_20261130-111043-835-4.webp",
+    "hasImg": true,
     "showImg": false
    }
   ],
-  "isNew": false,
-  "specImgsOn": false
+  "isNew": true,
+  "specImgsOn": true,
+  "isDefaultSpec": false
  },
  {
   "id": 43,
@@ -2916,21 +2949,21 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【951】E款24.6-4",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/044_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【1474】E款24.9-6",
-    "price": 16,
+    "price": 15,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/044_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【1271p】E款24.10-9",
-    "price": 15,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/044_s03.webp",
     "hasImg": false,
     "showImg": false
@@ -2995,21 +3028,21 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【2242p】25年6-9月",
-    "price": 24,
+    "price": 20,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/046_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【2304p】25年3-6月",
-    "price": 25,
+    "price": 20,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/046_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【899】C款25.01及之前",
-    "price": 10,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/046_s04.webp",
     "hasImg": true,
     "showImg": true
@@ -3439,7 +3472,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "默认款（详情咨询）",
-    "price": 16,
+    "price": 12,
     "img": "",
     "hasImg": false,
     "showImg": false
@@ -3469,14 +3502,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1735p】D款25.03-05",
-    "price": 18,
+    "price": 17,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/053_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【1800p】D款24.12-25.03",
-    "price": 19,
+    "price": 18,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/053_s02.webp",
     "hasImg": false,
     "showImg": false
@@ -3564,7 +3597,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "默认款（详情咨询）",
-    "price": 11,
+    "price": 9,
     "img": "",
     "hasImg": false,
     "showImg": false
@@ -4194,14 +4227,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【59部】3d动画f25.07-09",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/063_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【118部】3d动画f25.02-07",
-    "price": 17,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/063_s02.webp",
     "hasImg": true,
     "showImg": true
@@ -4227,133 +4260,148 @@ window.PRODUCTS = [
   ],
   "specs": [
    {
-    "name": "颜色:【1186p】A款25.08-09",
+    "name": "颜色:【【1523p】F款25.09-11",
     "price": 15,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s01_20261130-111719-083-7.webp",
+    "hasImg": true,
+    "isNew": true
+   },
+   {
+    "name": "颜色:【2081p】B款25.04-12",
+    "price": 19,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s01_20261130-111302-134-6.webp",
+    "hasImg": true,
+    "isNew": true
+   },
+   {
+    "name": "颜色:【1186p】A款25.08-09",
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1177p】A款25.06-07",
-    "price": 15,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1137p】A款24.12-25.06",
-    "price": 14,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
-    "name": "颜色:【841】B款24.11-12",
-    "price": 12,
+    "name": "颜色:【1316】B款25.02-04",
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1103】B款24.12-25.1",
-    "price": 14,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
-    "name": "颜色:【1316】B款25.02-04",
-    "price": 16,
+    "name": "颜色:【841】B款24.11-12",
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【2242p】C款25年6-9月",
-    "price": 24,
+    "price": 20,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【2304p】C款25年3-6月",
-    "price": 25,
+    "price": 20,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【899】C款25.01及之前",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1184】C款25.02-03",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1735p】D款25.03-05",
-    "price": 18,
+    "price": 17,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1800p】D款24.12-25.03",
-    "price": 19,
+    "price": 18,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s12.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1271p】E款24.10-9",
-    "price": 14,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s13.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【951】E款24.6-4",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1474】E款24.9-6",
-    "price": 16,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s15.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1404p】F款25.05-06",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s16.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1192p】F款25.07-25.08",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s17.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1593】G款25.04-10",
-    "price": 18,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/064_s18.webp",
     "hasImg": true,
     "showImg": true
    }
   ],
-  "isNew": false
+  "isNew": true,
+  "isDefaultSpec": false
  },
  {
   "id": 65,
@@ -4906,14 +4954,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1073p】A款25.04-24.06",
-    "price": 13,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/075_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【1312p】A款24.03-06",
-    "price": 16,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/075_s02.webp",
     "hasImg": false,
     "showImg": false
@@ -5686,21 +5734,21 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1186p】A款25.08-09",
-    "price": 15,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/088_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1177p】A款25.06-07",
-    "price": 15,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/088_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1137p】A款24.12-25.06",
-    "price": 14,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/088_s03.webp",
     "hasImg": true,
     "showImg": true
@@ -5855,5 +5903,35 @@ window.PRODUCTS = [
   "isNew": false,
   "specImgsOn": true,
   "isDefaultSpec": false
+ },
+ {
+  "id": 92,
+  "goodsId": "",
+  "title": "122部热门建模师kabu高人气组合高清3d精美游戏同人建模",
+  "detail": "动作视频素材\n！47部有声+75部无声，详情介绍请翻看下图上说明！写的很清楚了！不用再问，拍下默认已看！\n！发电子压缩包！需要解压！请自备解压软件比如解压专家！\n！其他类似素材可见主页分类下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
+  "price": 12,
+  "cat": "3d动作包",
+  "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/092_m02_20261130-112550-784-12.webp",
+  "images": [
+   "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/092_m02_20261130-112550-784-12.webp",
+   "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/092_m05_20261130-112551-125-15.webp",
+   "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/092_m01_20261130-112550-624-11.webp",
+   "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/092_m03_20261130-112550-897-13.webp",
+   "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/092_m04_20261130-112551-009-14.webp",
+   "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/092_m07_20261130-112551-371-17.webp",
+   "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/092_m06_20261130-112551-239-16.webp",
+   "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/092_m08_20261130-112551-488-18.webp"
+  ],
+  "specs": [
+   {
+    "name": "【122部】建模师ka24.10-25.10",
+    "price": 13,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/092_s01_20261130-112720-947-19.webp",
+    "hasImg": true,
+    "showImg": false
+   }
+  ],
+  "isNew": true,
+  "isDefaultSpec": true
  }
 ];
