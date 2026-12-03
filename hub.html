@@ -30,10 +30,16 @@
         padding:11px 14px;text-align:center;}
   .help .h{font-size:12px;font-weight:700;color:var(--purple-d);margin-bottom:5px;}
   .help .b{font-size:12px;color:#6F6A85;line-height:1.7;}
+  .lockbar{display:none;align-items:center;gap:8px;background:#EDE9FF;border:1px solid #D8D2F2;
+        border-radius:12px;padding:10px 13px;margin-bottom:14px;font-size:12.5px;
+        color:var(--purple-d);font-weight:600;}
+  .lockbar .li{width:7px;height:7px;border-radius:50%;background:var(--purple);flex:none;}
+  .lockbar .reset{margin-left:auto;font-size:11.5px;color:var(--purple);
+        text-decoration:underline;flex:none;padding:2px 4px;}
   .list{display:flex;flex-direction:column;gap:9px;}
   .item{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid var(--line);
         border-radius:15px;padding:12px 14px;text-decoration:none;color:var(--ink);
-        box-shadow:0 3px 14px rgba(38,35,58,.045);transition:transform .14s,box-shadow .14s,border-color .14s;}
+        box-shadow:0 3px 14px rgba(38,35,58,.045);transition:transform .14s,box-shadow .14s,border-color .14s,opacity .18s;}
   .item:hover{border-color:#D8D2F2;box-shadow:0 6px 20px rgba(91,75,196,.12);}
   .item:active{transform:scale(.985);box-shadow:0 2px 8px rgba(38,35,58,.08);}
   .ic{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;
@@ -43,6 +49,15 @@
   .label{flex:1;font-size:15px;font-weight:700;color:#2A2740;}
   .arrow{width:24px;height:24px;border-radius:50%;background:#F5F3FC;color:#A9A2C4;
          display:flex;align-items:center;justify-content:center;font-size:16px;flex:none;}
+  /* 点击锁定后的状态 */
+  .item.chosen{border-color:var(--purple);background:#F7F5FF;
+        box-shadow:0 6px 22px rgba(91,75,196,.16);}
+  .item.chosen .arrow{background:var(--purple);color:#fff;font-size:14px;}
+  .item.chosen .label{color:var(--purple-d);}
+  .item.chosen .label::after{content:" · 已选";font-size:11px;color:var(--purple);font-weight:600;}
+  .item.locked{opacity:.4;pointer-events:none;filter:grayscale(.6);border-color:var(--line);
+        box-shadow:none;}
+  .item.locked .arrow{visibility:hidden;}
 </style>
 </head>
 <body>
@@ -61,16 +76,73 @@
     <div class="b">复制显示的网址，粘贴在默认浏览器打开即可</div>
   </div>
 
-  <div class="list">
-    <a class="item" href="https://shop.moyuaidunrou.dpdns.org/?ch=xhs"><span class="ic ic-xhs" style="background:#FF2442">小红书</span><span class="label">来自 · 小红书专区</span><span class="arrow">›</span></a>
-    <a class="item" href="https://shop.moyuaidunrou.dpdns.org/?ch=wb"><span class="ic" style="background:#E6162D">微博</span><span class="label">来自 · 微博专区</span><span class="arrow">›</span></a>
-    <a class="item" href="https://shop.moyuaidunrou.dpdns.org/?ch=bili"><span class="ic" style="background:#FB7299">B站</span><span class="label">来自 · B站专区</span><span class="arrow">›</span></a>
-    <a class="item" href="https://shop.moyuaidunrou.dpdns.org/?ch=xy"><span class="ic" style="background:#FFC300;color:#7a5a00">闲鱼</span><span class="label">来自 · 闲鱼专区</span><span class="arrow">›</span></a>
-    <a class="item" href="https://shop.moyuaidunrou.dpdns.org/?ch=qq"><span class="ic" style="background:#12B7F5">QQ</span><span class="label">来自 · QQ专区</span><span class="arrow">›</span></a>
-    <a class="item" href="https://shop.moyuaidunrou.dpdns.org/?ch=tb"><span class="ic" style="background:#3385FF">贴吧</span><span class="label">来自 · 贴吧专区</span><span class="arrow">›</span></a>
-    <a class="item" href="https://shop.moyuaidunrou.dpdns.org/?ch=db"><span class="ic" style="background:#2E963F">豆瓣</span><span class="label">来自 · 豆瓣专区</span><span class="arrow">›</span></a>
-    <a class="item" href="https://shop.moyuaidunrou.dpdns.org/?ch=tt"><span class="ic" style="background:#F04142">头条</span><span class="label">来自 · 头条专区</span><span class="arrow">›</span></a>
+  <div class="lockbar" id="lockbar">
+    <span class="li"></span>
+    <span id="locktext">已锁定来源</span>
+    <span class="reset" id="resetBtn">重选</span>
+  </div>
+
+  <div class="list" id="list">
+    <a class="item" data-ch="xhs" href="https://shop.moyuaidunrou.dpdns.org/?ch=xhs"><span class="ic ic-xhs" style="background:#FF2442">小红书</span><span class="label">来自 · 小红书专区</span><span class="arrow">›</span></a>
+    <a class="item" data-ch="wb" href="https://shop.moyuaidunrou.dpdns.org/?ch=wb"><span class="ic" style="background:#E6162D">微博</span><span class="label">来自 · 微博专区</span><span class="arrow">›</span></a>
+    <a class="item" data-ch="bili" href="https://shop.moyuaidunrou.dpdns.org/?ch=bili"><span class="ic" style="background:#FB7299">B站</span><span class="label">来自 · B站专区</span><span class="arrow">›</span></a>
+    <a class="item" data-ch="xy" href="https://shop.moyuaidunrou.dpdns.org/?ch=xy"><span class="ic" style="background:#FFC300;color:#7a5a00">闲鱼</span><span class="label">来自 · 闲鱼专区</span><span class="arrow">›</span></a>
+    <a class="item" data-ch="qq" href="https://shop.moyuaidunrou.dpdns.org/?ch=qq"><span class="ic" style="background:#12B7F5">QQ</span><span class="label">来自 · QQ专区</span><span class="arrow">›</span></a>
+    <a class="item" data-ch="tb" href="https://shop.moyuaidunrou.dpdns.org/?ch=tb"><span class="ic" style="background:#3385FF">贴吧</span><span class="label">来自 · 贴吧专区</span><span class="arrow">›</span></a>
+    <a class="item" data-ch="db" href="https://shop.moyuaidunrou.dpdns.org/?ch=db"><span class="ic" style="background:#2E963F">豆瓣</span><span class="label">来自 · 豆瓣专区</span><span class="arrow">›</span></a>
+    <a class="item" data-ch="tt" href="https://shop.moyuaidunrou.dpdns.org/?ch=tt"><span class="ic" style="background:#F04142">头条</span><span class="label">来自 · 头条专区</span><span class="arrow">›</span></a>
   </div>
 </div>
+<script>
+(function(){
+  var KEY='moyu_hub_choice';
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var bar=document.getElementById('lockbar');
+  var locktext=document.getElementById('locktext');
+  var resetBtn=document.getElementById('resetBtn');
+
+  function chOf(a){return a.getAttribute('data-ch')||'';}
+  function nameOf(ch){var a=items.filter(function(x){return chOf(x)===ch;})[0];
+    return a?a.querySelector('.label').innerText.replace('来自 · ','').replace('专区',''):ch;}
+
+  function apply(ch){
+    items.forEach(function(a){
+      var c=chOf(a);
+      a.classList.remove('chosen','locked');
+      if(ch){
+        if(c===ch){a.classList.add('chosen');a.setAttribute('href','https://shop.moyuaidunrou.dpdns.org/?ch='+ch);}
+        else{a.classList.add('locked');a.removeAttribute('href');}
+      }else{
+        a.setAttribute('href','https://shop.moyuaidunrou.dpdns.org/?ch='+c);
+      }
+    });
+    if(ch){
+      bar.style.display='flex';
+      locktext.textContent='已锁定来源：'+nameOf(ch)+'，其他入口已关闭';
+    }else{
+      bar.style.display='none';
+    }
+  }
+
+  // 读取已选（同一浏览器会话内锁定，关闭会话后可重选）
+  var saved=sessionStorage.getItem(KEY);
+  if(saved) apply(saved);
+
+  items.forEach(function(a){
+    a.addEventListener('click',function(e){
+      var ch=chOf(a);
+      if(!ch){e.preventDefault();return;} // 已锁定的入口无 href，点不动
+      sessionStorage.setItem(KEY,ch);
+      apply(ch); // 立即锁定其他入口，随后正常跳转
+    });
+  });
+
+  resetBtn.addEventListener('click',function(e){
+    e.preventDefault();e.stopPropagation();
+    sessionStorage.removeItem(KEY);
+    apply('');
+  });
+})();
+</script>
 </body>
 </html>
