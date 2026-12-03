@@ -30,12 +30,6 @@
         padding:11px 14px;text-align:center;}
   .help .h{font-size:12px;font-weight:700;color:var(--purple-d);margin-bottom:5px;}
   .help .b{font-size:12px;color:#6F6A85;line-height:1.7;}
-  .lockbar{display:none;align-items:center;gap:8px;background:#EDE9FF;border:1px solid #D8D2F2;
-        border-radius:12px;padding:10px 13px;margin-bottom:14px;font-size:12.5px;
-        color:var(--purple-d);font-weight:600;}
-  .lockbar .li{width:7px;height:7px;border-radius:50%;background:var(--purple);flex:none;}
-  .lockbar .reset{margin-left:auto;font-size:11.5px;color:var(--purple);
-        text-decoration:underline;flex:none;padding:2px 4px;}
   .list{display:flex;flex-direction:column;gap:9px;}
   .item{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid var(--line);
         border-radius:15px;padding:12px 14px;text-decoration:none;color:var(--ink);
@@ -76,12 +70,6 @@
     <div class="b">复制显示的网址，粘贴在默认浏览器打开即可</div>
   </div>
 
-  <div class="lockbar" id="lockbar">
-    <span class="li"></span>
-    <span id="locktext">已锁定来源</span>
-    <span class="reset" id="resetBtn">重选</span>
-  </div>
-
   <div class="list" id="list">
     <a class="item" data-ch="xhs" href="https://shop.moyuaidunrou.dpdns.org/?ch=xhs"><span class="ic ic-xhs" style="background:#FF2442">小红书</span><span class="label">来自 · 小红书专区</span><span class="arrow">›</span></a>
     <a class="item" data-ch="wb" href="https://shop.moyuaidunrou.dpdns.org/?ch=wb"><span class="ic" style="background:#E6162D">微博</span><span class="label">来自 · 微博专区</span><span class="arrow">›</span></a>
@@ -95,52 +83,18 @@
 </div>
 <script>
 (function(){
-  var KEY='moyu_hub_choice';
   var items=[].slice.call(document.querySelectorAll('.item'));
-  var bar=document.getElementById('lockbar');
-  var locktext=document.getElementById('locktext');
-  var resetBtn=document.getElementById('resetBtn');
-
-  function chOf(a){return a.getAttribute('data-ch')||'';}
-  function nameOf(ch){var a=items.filter(function(x){return chOf(x)===ch;})[0];
-    return a?a.querySelector('.label').innerText.replace('来自 · ','').replace('专区',''):ch;}
-
-  function apply(ch){
-    items.forEach(function(a){
-      var c=chOf(a);
-      a.classList.remove('chosen','locked');
-      if(ch){
-        if(c===ch){a.classList.add('chosen');a.setAttribute('href','https://shop.moyuaidunrou.dpdns.org/?ch='+ch);}
-        else{a.classList.add('locked');a.removeAttribute('href');}
-      }else{
-        a.setAttribute('href','https://shop.moyuaidunrou.dpdns.org/?ch='+c);
-      }
-    });
-    if(ch){
-      bar.style.display='flex';
-      locktext.textContent='已锁定来源：'+nameOf(ch)+'，其他入口已关闭';
-    }else{
-      bar.style.display='none';
-    }
-  }
-
-  // 读取已选（同一浏览器会话内锁定，关闭会话后可重选）
-  var saved=sessionStorage.getItem(KEY);
-  if(saved) apply(saved);
-
   items.forEach(function(a){
     a.addEventListener('click',function(e){
-      var ch=chOf(a);
-      if(!ch){e.preventDefault();return;} // 已锁定的入口无 href，点不动
-      sessionStorage.setItem(KEY,ch);
-      apply(ch); // 立即锁定其他入口，随后正常跳转
+      // 已置灰的入口没有 href，点不动
+      if(!a.getAttribute('href')){e.preventDefault();return;}
+      // 选中当前项，其余置灰且不可点
+      items.forEach(function(x){
+        if(x===a){x.classList.add('chosen');}
+        else{x.classList.add('locked');x.removeAttribute('href');}
+      });
+      // 随后正常跳转到带 ?ch= 的专属页面
     });
-  });
-
-  resetBtn.addEventListener('click',function(e){
-    e.preventDefault();e.stopPropagation();
-    sessionStorage.removeItem(KEY);
-    apply('');
   });
 })();
 </script>
