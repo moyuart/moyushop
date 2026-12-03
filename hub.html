@@ -83,16 +83,33 @@
 </div>
 <script>
 (function(){
+  var KEY='moyu_hub_choice';
   var items=[].slice.call(document.querySelectorAll('.item'));
+  function chOf(a){return a.getAttribute('data-ch')||'';}
+
+  function apply(ch){
+    items.forEach(function(x){
+      x.classList.remove('chosen','locked');
+      if(ch){
+        if(chOf(x)===ch){x.classList.add('chosen');x.setAttribute('href','https://shop.moyuaidunrou.dpdns.org/?ch='+ch);}
+        else{x.classList.add('locked');x.removeAttribute('href');}
+      }else{
+        x.setAttribute('href','https://shop.moyuaidunrou.dpdns.org/?ch='+chOf(x));
+      }
+    });
+  }
+
+  // 页面加载即恢复已选状态：刷新、关闭重开、返回都保持选中+置灰
+  var saved=localStorage.getItem(KEY);
+  if(saved) apply(saved);
+
   items.forEach(function(a){
     a.addEventListener('click',function(e){
-      // 已置灰的入口没有 href，点不动
       if(!a.getAttribute('href')){e.preventDefault();return;}
-      // 选中当前项，其余置灰且不可点
-      items.forEach(function(x){
-        if(x===a){x.classList.add('chosen');}
-        else{x.classList.add('locked');x.removeAttribute('href');}
-      });
+      var ch=chOf(a);
+      if(!ch) return;
+      localStorage.setItem(KEY,ch); // 永久保存，刷新/返回都不恢复
+      apply(ch);
       // 随后正常跳转到带 ?ch= 的专属页面
     });
   });
