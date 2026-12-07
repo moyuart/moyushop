@@ -70,49 +70,81 @@
     <div class="b">复制显示的网址，粘贴在默认浏览器打开即可</div>
   </div>
 
-  <div class="list" id="list">
-    <a class="item" data-ch="xhs" href="https://shop.moyuaidunrou.dpdns.org/?ch=xhs"><span class="ic ic-xhs" style="background:#FF2442">小红书</span><span class="label">来自 · 小红书专区</span><span class="arrow">›</span></a>
-    <a class="item" data-ch="wb" href="https://shop.moyuaidunrou.dpdns.org/?ch=wb"><span class="ic" style="background:#E6162D">微博</span><span class="label">来自 · 微博专区</span><span class="arrow">›</span></a>
-    <a class="item" data-ch="bili" href="https://shop.moyuaidunrou.dpdns.org/?ch=bili"><span class="ic" style="background:#FB7299">B站</span><span class="label">来自 · B站专区</span><span class="arrow">›</span></a>
-    <a class="item" data-ch="xy" href="https://shop.moyuaidunrou.dpdns.org/?ch=xy"><span class="ic" style="background:#FFC300;color:#7a5a00">闲鱼</span><span class="label">来自 · 闲鱼专区</span><span class="arrow">›</span></a>
-    <a class="item" data-ch="qq" href="https://shop.moyuaidunrou.dpdns.org/?ch=qq"><span class="ic" style="background:#12B7F5">QQ</span><span class="label">来自 · QQ专区</span><span class="arrow">›</span></a>
-    <a class="item" data-ch="tb" href="https://shop.moyuaidunrou.dpdns.org/?ch=tb"><span class="ic" style="background:#3385FF">贴吧</span><span class="label">来自 · 贴吧专区</span><span class="arrow">›</span></a>
-    <a class="item" data-ch="db" href="https://shop.moyuaidunrou.dpdns.org/?ch=db"><span class="ic" style="background:#2E963F">豆瓣</span><span class="label">来自 · 豆瓣专区</span><span class="arrow">›</span></a>
-    <a class="item" data-ch="tt" href="https://shop.moyuaidunrou.dpdns.org/?ch=tt"><span class="ic" style="background:#F04142">头条</span><span class="label">来自 · 头条专区</span><span class="arrow">›</span></a>
-  </div>
+  <!-- 渠道列表由 hub-config.js 动态渲染；以后改平台/顺序只改配置文件即可 -->
+  <div class="list" id="list"></div>
 </div>
 <script>
 (function(){
   var KEY='moyu_hub_choice';
-  var items=[].slice.call(document.querySelectorAll('.item'));
+  var BASE='https://shop.moyuaidunrou.dpdns.org/';
+  var list=document.getElementById('list');
+
   function chOf(a){return a.getAttribute('data-ch')||'';}
 
   function apply(ch){
+    var items=[].slice.call(list.querySelectorAll('.item'));
     items.forEach(function(x){
       x.classList.remove('chosen','locked');
       if(ch){
-        if(chOf(x)===ch){x.classList.add('chosen');x.setAttribute('href','https://shop.moyuaidunrou.dpdns.org/?ch='+ch);}
+        if(chOf(x)===ch){x.classList.add('chosen');x.setAttribute('href',BASE+'?ch='+ch);}
         else{x.classList.add('locked');x.removeAttribute('href');}
       }else{
-        x.setAttribute('href','https://shop.moyuaidunrou.dpdns.org/?ch='+chOf(x));
+        x.setAttribute('href',BASE+'?ch='+chOf(x));
       }
     });
   }
 
-  // 页面加载即恢复已选状态：刷新、关闭重开、返回都保持选中+置灰
-  var saved=localStorage.getItem(KEY);
-  if(saved) apply(saved);
+  function render(channels){
+    list.innerHTML='';
+    channels.forEach(function(c){
+      var a=document.createElement('a');
+      a.className='item';
+      a.setAttribute('data-ch',c.ch);
+      a.setAttribute('href',BASE+'?ch='+c.ch);
 
-  items.forEach(function(a){
-    a.addEventListener('click',function(e){
-      if(!a.getAttribute('href')){e.preventDefault();return;}
-      var ch=chOf(a);
-      if(!ch) return;
-      localStorage.setItem(KEY,ch); // 永久保存，刷新/返回都不恢复
-      apply(ch);
-      // 随后正常跳转到带 ?ch= 的专属页面
+      var ic=document.createElement('span');
+      ic.className='ic'+(c.cls?' '+c.cls:'');
+      ic.style.background=c.color;
+      if(c.textColor) ic.style.color=c.textColor;
+      ic.textContent=c.short;
+
+      var label=document.createElement('span');
+      label.className='label';
+      label.textContent='来自 · '+c.name+'专区';
+
+      var arrow=document.createElement('span');
+      arrow.className='arrow';
+      arrow.textContent='›';
+
+      a.appendChild(ic); a.appendChild(label); a.appendChild(arrow);
+      a.addEventListener('click',function(e){
+        if(!a.getAttribute('href')){e.preventDefault();return;}
+        var ch=chOf(a);
+        if(!ch) return;
+        localStorage.setItem(KEY,ch); // 永久保存，刷新/返回都不恢复
+        apply(ch);
+        // 随后正常跳转到带 ?ch= 的专属页面
+      });
+      list.appendChild(a);
     });
-  });
+    // 页面加载即恢复已选状态：刷新、关闭重开、返回都保持选中+置灰
+    var saved=localStorage.getItem(KEY);
+    if(saved) apply(saved);
+  }
+
+  function fail(){
+    list.innerHTML='<div style="padding:22px;text-align:center;color:#8B86A0;font-size:13px">列表加载失败，请刷新重试</div>';
+  }
+
+  // 带时间戳读取配置：每次打开都拿最新版，改配置后同一个码即时生效、不受 CDN 缓存影响
+  var s=document.createElement('script');
+  s.src='hub-config.js?t='+Date.now();
+  s.onload=function(){
+    if(window.MOYU_HUB_CHANNELS && window.MOYU_HUB_CHANNELS.length) render(window.MOYU_HUB_CHANNELS);
+    else fail();
+  };
+  s.onerror=fail;
+  document.head.appendChild(s);
 })();
 </script>
 </body>

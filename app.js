@@ -13,7 +13,7 @@ let visibleCount = 40; // 首屏渐进加载：先显示 40 款
 /* ---------- 渠道来源追踪：专属短链 ?ch=xxx → 记住来源 → 咨询图印水印 ----------
    买家从哪个平台的短链进来，就把来源记进 localStorage，生成咨询图时印右上角。
    店主看到图上的「来源：B站」等字样即可记台账，买家无感、无需配合。 */
-const CH_NAME={bili:'B站',wb:'微博',bjh:'百家号',db:'豆瓣',tt:'头条',tb:'贴吧',xy:'闲鱼',qq:'QQ',xhs:'小红书'};
+const CH_NAME={bili:'B站',wb:'微博',bjh:'百家号',db:'豆瓣',tt:'头条',tb:'贴吧',xy:'闲鱼',qq:'QQ',xhs:'小红书',dy:'抖音'};
 (function(){
   try{
     const m=location.search.match(/[?&]ch=([a-z0-9_-]+)/i);
