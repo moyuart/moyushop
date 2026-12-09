@@ -317,5 +317,31 @@
 <script>window.DATA_VER = (window.PRODUCTS_VERSION||'v1');</script>
 <script src="calc.js?v=20261130113703-130b0a41"></script>
 <script src="app.js?v=20261130113703-130b0a41"></script>
+<script>
+/* ---- 版本自检：破 CDN 缓存，确保老用户在原网址也能第一时间看到上新商品 ----
+   原理：用一个带随机时间戳的请求读极轻量的 version.json（CDN 必然回源拿最新），
+   对比当前页面资源引用的 ?v= 版本号；若线上已更新而本页是旧缓存，则自动重载
+   到带 _nc 参数的网址破缓存。已带 _nc 则跳过，避免死循环。渠道参数 ?ch= 会保留。 */
+(function(){
+  try{
+    if(new URLSearchParams(location.search).has('_nc')) return; // 已重载过，不再自检
+    var tag=document.querySelector('script[src*="products.js"]');
+    if(!tag) return;
+    var m=(tag.src||'').match(/[?&]v=([^&]+)/);
+    if(!m) return;
+    var cur=m[1];
+    fetch('version.json?t='+Date.now(),{cache:'no-store'})
+      .then(function(r){return r.ok?r.json():null;})
+      .then(function(d){
+        if(d && d.v && d.v!==cur){
+          var u=location.pathname+'?_nc='+Date.now();
+          var ch=location.search.match(/[?&]ch=([a-z0-9_-]+)/i);
+          if(ch) u+='&ch='+ch[1];
+          location.replace(u);
+        }
+      }).catch(function(){});
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
