@@ -29,9 +29,9 @@
   "currenciesAccepted": "CNY"
 }
 </script>
-<link rel="stylesheet" href="styles.css?v=20261209153603-f79b03aa">
-<script src="site.js?v=20261209153603-f79b03aa"></script>
-<script src="products.js?v=20261209153603-f79b03aa"></script>
+<link rel="stylesheet" href="styles.css?v=20261209153603-62b5c972">
+<script src="site.js?v=20261209153603-62b5c972"></script>
+<script src="products.js?v=20261209153603-62b5c972"></script>
 </head>
 <body>
 
@@ -313,33 +313,66 @@
 
 <div class="toast" id="toast" hidden></div>
 
+<!-- 上新提示条：发现新版本时轻量提示，用户点击「查看」才更新（不打断浏览） -->
+<div class="update-tip" id="updateTip" hidden role="status" aria-live="polite">
+  <span class="ut-ico">新品</span>
+  <span class="ut-txt"><b>店铺上新啦</b><small>点击查看最新商品</small></span>
+  <button class="ut-btn" id="utBtn">查看</button>
+  <button class="ut-close" id="utClose" aria-label="关闭提示"><svg class="ic"><use href="#i-close"/></svg></button>
+</div>
+
 <!-- 数据版本：改数据后手动 +1 可强制刷新 CDN 缓存 -->
 <script>window.DATA_VER = (window.PRODUCTS_VERSION||'v1');</script>
-<script src="calc.js?v=20261209153603-f79b03aa"></script>
-<script src="app.js?v=20261209153603-f79b03aa"></script>
+<script src="calc.js?v=20261209153603-62b5c972"></script>
+<script src="app.js?v=20261209153603-62b5c972"></script>
 <script>
-/* ---- 版本自检：破 CDN 缓存，确保老用户在原网址也能第一时间看到上新商品 ----
-   原理：用一个带随机时间戳的请求读极轻量的 version.json（CDN 必然回源拿最新），
-   对比当前页面资源引用的 ?v= 版本号；若线上已更新而本页是旧缓存，则自动重载
-   到带 _nc 参数的网址破缓存。已带 _nc 则跳过，避免死循环。渠道参数 ?ch= 会保留。 */
+/* ---- 上新提示：破 CDN 缓存 + 不打断浏览 ----
+   用一个带随机时间戳的请求读极轻量 version.json（CDN 必然回源拿最新），
+   对比当前页 ?v= 版本号。若线上已更新而本页是旧缓存，只显示轻量提示条，
+   用户点「查看」才重载到带 _nc 的网址破缓存（保留 ?ch= 渠道参数）。
+   触发时机：①加载时 ②切回标签页(visibilitychange) ③可见时每2分钟轮询。
+   用 sessionStorage 记住已提示版本，同一版本不重复打扰；已带 _nc 则跳过防死循环。 */
 (function(){
   try{
-    if(new URLSearchParams(location.search).has('_nc')) return; // 已重载过，不再自检
+    var KEY='moyu_update_notice';
     var tag=document.querySelector('script[src*="products.js"]');
     if(!tag) return;
     var m=(tag.src||'').match(/[?&]v=([^&]+)/);
     if(!m) return;
     var cur=m[1];
-    fetch('version.json?t='+Date.now(),{cache:'no-store'})
-      .then(function(r){return r.ok?r.json():null;})
-      .then(function(d){
-        if(d && d.v && d.v!==cur){
-          var u=location.pathname+'?_nc='+Date.now();
-          var ch=location.search.match(/[?&]ch=([a-z0-9_-]+)/i);
-          if(ch) u+='&ch='+ch[1];
-          location.replace(u);
-        }
-      }).catch(function(){});
+    var tip=document.getElementById('updateTip');
+    var btn=document.getElementById('utBtn');
+    var cls=document.getElementById('utClose');
+    if(!tip||!btn||!cls) return;
+    if(new URLSearchParams(location.search).has('_nc')) return; // 已重载过，不再检测
+
+    function shown(v){ try{ return sessionStorage.getItem(KEY)===v; }catch(e){ return false; } }
+    function mark(v){ try{ sessionStorage.setItem(KEY,v); }catch(e){} }
+    function doUpdate(){
+      var u=location.pathname+'?_nc='+Date.now();
+      var ch=location.search.match(/[?&]ch=([a-z0-9_-]+)/i);
+      if(ch) u+='&ch='+ch[1];
+      location.replace(u);
+    }
+    btn.addEventListener('click',doUpdate);
+    cls.addEventListener('click',function(){ tip.hidden=true; });
+
+    var busy=false;
+    function check(){
+      if(busy || document.hidden) return;
+      busy=true;
+      fetch('version.json?t='+Date.now(),{cache:'no-store'})
+        .then(function(r){return r.ok?r.json():null;})
+        .then(function(d){
+          if(d && d.v && d.v!==cur && !shown(d.v)){
+            mark(d.v);
+            tip.hidden=false;
+          }
+        }).catch(function(){}).finally(function(){busy=false;});
+    }
+    check(); // ① 加载时
+    document.addEventListener('visibilitychange',function(){ if(!document.hidden) check(); }); // ② 切回
+    setInterval(check, 120000); // ③ 可见时每2分钟
   }catch(e){}
 })();
 </script>
