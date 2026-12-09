@@ -1,5 +1,5 @@
-// 商品数据（本地后台导出 2026/11/30 11:37:03）
-window.PRODUCTS_VERSION="20261130113703";
+// 商品数据（本地后台导出 2026/12/9 15:36:03）
+window.PRODUCTS_VERSION="20261209153603";
 window.PRODUCTS = [
  {
   "id": 2,
@@ -715,6 +715,13 @@ window.PRODUCTS = [
   ],
   "specs": [
    {
+    "name": "【890+9】洛恩",
+    "price": 13,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s01_20261209-153511-879-3.webp",
+    "hasImg": true,
+    "isNew": true
+   },
+   {
     "name": "颜色:【559+3】1月新杜林",
     "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s01.webp",
@@ -792,7 +799,8 @@ window.PRODUCTS = [
     "showImg": true
    }
   ],
-  "isNew": false
+  "isNew": true,
+  "isDefaultSpec": false
  },
  {
   "id": 10,
@@ -843,6 +851,13 @@ window.PRODUCTS = [
    "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_m09.webp"
   ],
   "specs": [
+   {
+    "name": "【592+2】不死途（内附赠品）",
+    "price": 11,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s01_20261209-152746-732-2.webp",
+    "hasImg": true,
+    "isNew": true
+   },
    {
     "name": "颜色:【9月新1004+23】万敌",
     "price": 15,
@@ -1022,7 +1037,8 @@ window.PRODUCTS = [
     "showImg": true
    }
   ],
-  "isNew": false
+  "isNew": true,
+  "isDefaultSpec": false
  },
  {
   "id": 12,
@@ -3812,12 +3828,19 @@ window.PRODUCTS = [
   ],
   "specs": [
    {
-    "name": "颜色:【同人图数+动画数+音】人名(规格说明)",
+    "name": "颜色:【同人图数+动画数+音频】人名(规格说明勿拍)",
     "price": 1,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s01.webp",
     "hasImg": true,
     "showImg": true,
     "isNew": false
+   },
+   {
+    "name": "【890+9】洛恩",
+    "price": 13,
+    "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s01_20261209-152603-933-1.webp",
+    "hasImg": true,
+    "isNew": true
    },
    {
     "name": "颜色:【7月新1059+13】公爵莱欧",
@@ -4011,7 +4034,8 @@ window.PRODUCTS = [
     "showImg": true
    }
   ],
-  "isNew": false
+  "isNew": true,
+  "isDefaultSpec": false
  },
  {
   "id": 61,
