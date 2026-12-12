@@ -66,7 +66,7 @@ function loadFavs(){ try{ return JSON.parse(localStorage.getItem('moyu_favs')||'
 function saveFavs(){ localStorage.setItem('moyu_favs', JSON.stringify(FAVS)); updateFavCount(); }
 function updateFavCount(){
   const n=FAVS.length;
-  ['favCountTop','favCountTab'].forEach(id=>{ const el=document.getElementById(id); if(el) el.textContent=n; });
+  ['favCountTop','favCountTab','favCountDetail'].forEach(id=>{ const el=document.getElementById(id); if(el) el.textContent=n; });
   const b=document.getElementById('favCountTab'); if(b) b.style.display=n?'flex':'none';
 }
 function favKey(pid, specIdx){ return pid+'#'+specIdx; }
@@ -273,7 +273,10 @@ function showDetail(id){
 
   v.innerHTML=`
     <div class="detail-wrap">
-      <button class="btn-back" onclick="goBack()"><svg class="ic"><use href="#i-back"/></svg> 返回商品列表</button>
+      <div class="detail-nav">
+        <button class="btn-back" onclick="goBack()"><svg class="ic"><use href="#i-back"/></svg> 返回商品列表</button>
+        <button class="btn-fav-entry" onclick="goFav()"><svg class="ic"><use href="#i-star"/></svg> 我的收藏<span class="fe-badge" id="favCountDetail">0</span></button>
+      </div>
       <div class="detail-top">
         <div class="gallery-card">
           <div class="gallery-main" id="galleryMainBox" onclick="onGalleryTap(event)">
@@ -805,7 +808,7 @@ async function genPoster(){
 async function drawLongPoster(items, pageNo, totalPage, order, totalCount){
   // 并行预加载：本页所有规格图 + 二维码同时下载
   await preloadImgs([...items.map(it=>it.specImg||it.cover), SITE.qr]);
-  const W=720,pad=30,headerH=130,itemH=170,footH=300;
+  const W=720,pad=30,headerH=130,itemH=190,footH=300;
   const H=headerH+items.length*itemH+footH;
   const c=document.createElement('canvas'); c.width=W;c.height=H;
   const ctx=c.getContext('2d');
@@ -813,24 +816,24 @@ async function drawLongPoster(items, pageNo, totalPage, order, totalCount){
   ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
   ctx.fillStyle='#5B4BC4';ctx.fillRect(0,0,W,headerH);
   ctx.fillStyle='#fff';ctx.font='bold 36px sans-serif';ctx.fillText(SITE.shopName||'墨鱼铺子',pad,62);
-  ctx.font='22px sans-serif';ctx.fillText(`我想要的这些（第${pageNo}/${totalPage}张）`,pad,104);
+  ctx.font='22px sans-serif';ctx.fillText(totalPage>1?`我想要的这些（第${pageNo}/${totalPage}张）`:'我想要的这些（见图选规格）',pad,104);
   drawChannelBadge(ctx,W-pad,64,18); // 右上角来源水印（仅从专属短链进入时显示）
   let y=headerH+18;
   for(const it of items){
     ctx.fillStyle='#fff';roundRect(ctx,pad-6,y-6,W-2*pad+12,itemH-12,14);ctx.fill();
-    // 有规格图直接当主图显示，没有才用商品主图兜底（图缩到 124 适配更紧凑的每页 8 款）
-    await tryDrawImg(ctx,it.specImg||it.cover,pad,y,124,124,true);
-    const tx=pad+144;
-    ctx.fillStyle='#26233A';ctx.font='bold 21px sans-serif';wrapText(ctx,it.title,tx,y+30,W-pad-tx-10,27,2);
-    ctx.fillStyle='#5B4BC4';ctx.font='18px sans-serif';wrapText(ctx,'规格：'+it.specName,tx,y+90,W-pad-tx-10,23,2);
-    ctx.fillStyle='#E23E58';ctx.font='bold 30px sans-serif';ctx.fillText('¥'+it.price,tx,y+150);
+    // 有规格图直接当主图显示，没有才用商品主图兜底（图 142，卡片高 190，价格稳稳落在卡片内）
+    await tryDrawImg(ctx,it.specImg||it.cover,pad,y,142,142,true);
+    const tx=pad+160;
+    ctx.fillStyle='#26233A';ctx.font='bold 21px sans-serif';wrapText(ctx,it.title,tx,y+34,W-pad-tx-10,28,2);
+    ctx.fillStyle='#5B4BC4';ctx.font='18px sans-serif';wrapText(ctx,'规格：'+it.specName,tx,y+98,W-pad-tx-10,24,2);
+    ctx.fillStyle='#E23E58';ctx.font='bold 30px sans-serif';ctx.fillText('¥'+it.price,tx,y+164);
     y+=itemH;
   }
   const by=H-footH+14;
   ctx.fillStyle='#fff';roundRect(ctx,pad-6,by,W-2*pad+12,footH-20,14);ctx.fill();
   // 左右分栏：左侧文字区固定宽度，右侧留给二维码，两者绝不重叠
   const qrX=W-pad-150, textMaxW=(qrX-16)-pad; // 文字最多画到二维码左侧再留16px
-  fitText(ctx,'把这几张图发QQ给店主，说"图里这些我都要"',pad,by+40,textMaxW,23,true,'#26233A');
+  fitText(ctx,totalPage>1?'把这几张图发QQ给店主，说"图里这些我都要"':'把这张图发QQ给店主，说"图里这些我都要"',pad,by+40,textMaxW,23,true,'#26233A');
   // 真实金额明细（每页同一份合计）—— 各行独立、限宽，杜绝大字长串越界
   if(order){
     ctx.fillStyle='#7C7791';ctx.font='20px sans-serif';
@@ -959,7 +962,8 @@ async function genLongPoster(){
   try{
     // 用Calc按勾选的收藏项算真实金额（含优惠/门槛/所选赠品），每页标同一份，避免只发一页时对不上
     const order=CALC.calcOrder(sel.map(f=>({price:f.price,qty:1})), SITE.promo||{}, state.giftId);
-    const PER=8,pages=Math.ceil(sel.length/PER);
+    // 一张长图放下全部勾选款（跟详情页咨询图一致，弹窗内可上下滚动）；仅当超过 25 款为防止 canvas 过高才拆第二张
+    const PER=25,pages=Math.ceil(sel.length/PER);
     posterPages=[];
     for(let i=0;i<pages;i++) posterPages.push(await drawLongPoster(sel.slice(i*PER,(i+1)*PER),i+1,pages,order,sel.length));
     posterIdx=0;showPoster();
