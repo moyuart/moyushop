@@ -1,5 +1,5 @@
-// 商品数据（本地后台导出 2026/12/9 15:36:03）
-window.PRODUCTS_VERSION="20261209153603";
+// 商品数据（起价按最低规格价校正 2026/12/12 14:43:02）
+window.PRODUCTS_VERSION="20261212144302";
 window.PRODUCTS = [
  {
   "id": 2,
