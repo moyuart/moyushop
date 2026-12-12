@@ -232,6 +232,7 @@ function showDetail(id){
   const p=PRODUCTS.find(x=>x.id===id);
   if(!p){ showHome(); return; }
   state.detailId=id; state.selectedSpecs=new Set(); state.galleryIdx=0; state.galleryFromSpec=-1; state.giftId=null;
+  orderSource='detail'; // 复位订单来源：避免收藏页赠品操作残留，导致详情页咨询图金额取错（¥0/错价）
   document.getElementById('view-home').hidden=true;
   document.getElementById('view-fav').hidden=true;
   const v=document.getElementById('view-detail'); v.hidden=false; setActiveTab('home');
@@ -251,6 +252,7 @@ function showDetail(id){
   </div>`:'';
   const specHtml=p.specs.map((s,i)=>{
     const withImg=specShowImg(s,p);
+    // 点图与点文字两件事分开：图=只看大图(stopPropagation 阻止冒泡到卡片选中)；文字/卡片区=选中
     const pic=withImg?`<div class="si-pic" title="点图看大图" onclick="previewSpecImg(event,${i})"><img class="si-img" src="${imgUrl(s.img)}" alt="" loading="lazy" onerror="imgErr(this)"><span class="si-pic-hint">点图看大图</span></div>`:'';
     const folded=i>=SPEC_FOLD_AT?' spec-fold':'';
     const newTag=s.isNew?'<span class="si-new">新品</span>':'';
@@ -258,7 +260,7 @@ function showDetail(id){
     <div class="spec-item${withImg?'':' spec-text'}${folded}" id="spec-${i}" data-specname="${esc(s.name).toLowerCase()}" onclick="toggleSpec(${i})">
       <span class="si-check"><svg class="ic"><use href="#i-check"/></svg></span>
       ${pic}
-      <div class="si-name">${esc(s.name)}</div>
+      <div class="si-name" title="点文字选中">${esc(s.name)}</div>
       ${newTag}
       <div class="si-price num">¥${s.price}</div>
     </div>`;
@@ -299,7 +301,7 @@ function showDetail(id){
           <div class="d-sub">共 ${p.specs.length} 款可选，挑中几个都可以一起问</div>
           <div class="promo-strip" id="promoStrip" hidden></div>
           <div class="spec-head"><h3>想选哪个款？</h3></div>
-          <div class="spec-tip">看中哪个点哪个，可以多选，选好后点「生成咨询图」发给店主就行～</div>
+          <div class="spec-tip">点文字选中款式（可多选），点图片看大图；选好后点「生成咨询图」发给店主就行～</div>
           ${specTipBar}
           ${searchBox}
           <div class="spec-list" id="specList">${specHtml}</div>
@@ -320,7 +322,7 @@ function showDetail(id){
         </div>
         <div class="d-block">
           <h3>下单须知</h3>
-          <div class="d-note">① 看清规格 → ② 点方块选中 → ③ 生成咨询图保存到相册 → ④ 发 QQ 给店主，按图上款式规格回复你。<br>⑤ 首次购买先看顶上的解压教程。价格均为四舍五入后的整数，优惠后价格也取整。</div>
+          <div class="d-note">① 看清规格 → ② 点款式文字选中、点图片看大图 → ③ 生成咨询图保存到相册 → ④ 发 QQ 给店主，按图上款式规格回复你。<br>⑤ 首次购买先看顶上的解压教程。价格均为四舍五入后的整数，优惠后价格也取整。</div>
         </div>
       </div>
     </div>
@@ -392,12 +394,13 @@ function currentGalleryUrl(){
   const imgs=p.images.length?p.images:[p.cover.replace('/thumb/','/full/')];
   return imgs[state.galleryIdx]||imgs[0]||'';
 }
-/* 点规格图：打开全屏大图（含该商品所有规格图，可左右滑动对比），并顺手选中该规格+左侧联动 */
+/* 点规格图：只打开全屏大图预览，不自动选中（点文字才选中），连选多款不被打断。
+   注：e.stopPropagation 阻止冒泡到规格卡的 toggleSpec，是"两件事分开"的关键。 */
 function previewSpecImg(e,i){
   if(e){ e.stopPropagation(); e.preventDefault(); }
   const p=PRODUCTS.find(x=>x.id===state.detailId); if(!p) return;
   const s=p.specs[i]; if(!s||!s.img) return;
-  // 左侧大图联动 + 选中（桌面端实时可见）
+  // 左侧大图联动（桌面端实时可见）——仅预览，不改选中状态
   state.galleryFromSpec=i;
   const m=document.getElementById('galleryMain');
   if(m){ m.src=imgUrl(s.img); m.dataset.imgFb=''; m.onerror=function(){ const fb=imgFallback(this.src); if(fb){this.onerror=null;this.src=fb;} }; }
@@ -405,7 +408,7 @@ function previewSpecImg(e,i){
   document.querySelectorAll('.spec-item').forEach((el,j)=>el.classList.toggle('spec-preview',j===i));
   const tip=document.getElementById('galleryPreviewTip');
   if(tip){ tip.hidden=false; const n=document.getElementById('galleryPreviewName'); if(n)n.textContent='正在看：'+String(s.name||('规格'+(i+1))).slice(0,42); }
-  toggleSpec(i,true); // 点图即选中，与点规格卡行为一致
+  // 不再自动选中：选中请用点文字/卡片区。灯箱关闭后已选状态保持原样。
   // 打开全屏灯箱：把所有有图的规格组成数组，从当前这张开始，可左右滑动对比
   const withImg=p.specs.map((sp,idx)=>({sp,idx})).filter(o=>specShowImg(o.sp,p));
   const imgs=withImg.map(o=>o.sp.img);
@@ -616,8 +619,11 @@ function openGift(from){
     </div>
   `).join('');
   document.getElementById('giftConfirm').disabled=!state.giftId;
+  hideToast(); // 打开弹窗时清掉"还没达到赠品门槛哦"等旧 toast，避免与弹窗内容矛盾
   openModal('giftModal');
 }
+/* 仅隐藏 toast，不改文字（区别于 toast() 的显示） */
+function hideToast(){ clearTimeout(toastTimer); const el=document.getElementById('toast'); if(el)el.hidden=true; }
 function pickGift(id){ state.giftId=id; openGift(orderSource); }
 function confirmGift(){
   closeModal('giftModal');
@@ -672,9 +678,14 @@ function updateFavBtn(){
   });
 }
 
-/* ---------- 图片加载（canvas 用，带跨域） ---------- */
+/* ---------- 图片加载（canvas 用，带跨域） ----------
+   内存缓存：同一张图（含版本号 URL）只真正加载一次，后续命中缓存 Promise；
+   配合 drawPoster 里的并行预加载，把多图生成从"串行逐张"降到接近"一张的耗时"。 */
+const IMG_MEM=new Map();
 function loadImg(url){
-  return new Promise((res,rej)=>{
+  const key=imgUrl(url);
+  if(IMG_MEM.has(key)) return IMG_MEM.get(key);
+  const pr=new Promise((res,rej)=>{
     const im=new Image();
     im.crossOrigin='anonymous';
     im.onload=()=>res(im);
@@ -687,9 +698,14 @@ function loadImg(url){
         im2.src=fb;
       }else rej(new Error('img fail'));
     };
-    im.src=imgUrl(url);
+    im.src=key;
   });
+  IMG_MEM.set(key,pr);
+  pr.catch(()=>IMG_MEM.delete(key)); // 加载失败则清除缓存，允许下次重试
+  return pr;
 }
+/* 并行预加载一批图（失败不抛，交给 tryDrawImg 兜底灰块） */
+function preloadImgs(urls){ return Promise.all((urls||[]).filter(Boolean).map(u=>loadImg(u).catch(()=>null))); }
 function wrapText(ctx,text,x,y,maxW,lineH,maxLines){
   const chars=[...(text||'')]; let line='',lines=[];
   for(const ch of chars){
@@ -728,6 +744,8 @@ async function tryDrawImg(ctx,url,x,y,w,h,cover){
 
 /* ---------- 咨询海报（当前商品选中的规格） ---------- */
 async function drawPoster(items, order){
+  // 并行预加载：商品图 + 二维码同时下载，不再每张串行等待
+  await preloadImgs([...items.map(it=>it.img), SITE.qr]);
   const W=720, pad=36, headerH=140, itemH=210, footH=300;
   const H=headerH+items.length*itemH+footH;
   const c=document.createElement('canvas'); c.width=W; c.height=H;
@@ -771,6 +789,8 @@ async function drawPoster(items, order){
 async function genPoster(){
   const p=PRODUCTS.find(x=>x.id===state.detailId); if(!p) return;
   const idxs=[...state.selectedSpecs]; if(!idxs.length){ toast('先选一个款式哦～'); return; }
+  // 双保险：生成前强制按「详情页当前选中规格」计价，杜绝收藏页残留来源导致金额错/¥0
+  orderSource='detail';
   // 咨询图：该规格显示图就带自己的图；关了图/无图的规格才用主图替代（仅长图兜底）
   const mainImg=(p.images[0]||p.cover||'').replace('/thumb/','/full/');
   const items=idxs.map(i=>{ const s=p.specs[i]; const pic=specShowImg(s,p)?s.img:mainImg; return { img:pic, name:s.name, price:s.price }; });
@@ -783,7 +803,9 @@ async function genPoster(){
 
 /* ---------- 收藏长图（分页） ---------- */
 async function drawLongPoster(items, pageNo, totalPage, order, totalCount){
-  const W=720,pad=30,headerH=130,itemH=190,footH=300;
+  // 并行预加载：本页所有规格图 + 二维码同时下载
+  await preloadImgs([...items.map(it=>it.specImg||it.cover), SITE.qr]);
+  const W=720,pad=30,headerH=130,itemH=170,footH=300;
   const H=headerH+items.length*itemH+footH;
   const c=document.createElement('canvas'); c.width=W;c.height=H;
   const ctx=c.getContext('2d');
@@ -796,12 +818,12 @@ async function drawLongPoster(items, pageNo, totalPage, order, totalCount){
   let y=headerH+18;
   for(const it of items){
     ctx.fillStyle='#fff';roundRect(ctx,pad-6,y-6,W-2*pad+12,itemH-12,14);ctx.fill();
-    // 有规格图直接当主图显示，没有才用商品主图兜底
-    await tryDrawImg(ctx,it.specImg||it.cover,pad,y,142,142,true);
-    const tx=pad+160;
-    ctx.fillStyle='#26233A';ctx.font='bold 21px sans-serif';wrapText(ctx,it.title,tx,y+32,W-pad-tx-10,28,2);
-    ctx.fillStyle='#5B4BC4';ctx.font='18px sans-serif';wrapText(ctx,'规格：'+it.specName,tx,y+96,W-pad-tx-10,24,2);
-    ctx.fillStyle='#E23E58';ctx.font='bold 30px sans-serif';ctx.fillText('¥'+it.price,tx,y+160);
+    // 有规格图直接当主图显示，没有才用商品主图兜底（图缩到 124 适配更紧凑的每页 8 款）
+    await tryDrawImg(ctx,it.specImg||it.cover,pad,y,124,124,true);
+    const tx=pad+144;
+    ctx.fillStyle='#26233A';ctx.font='bold 21px sans-serif';wrapText(ctx,it.title,tx,y+30,W-pad-tx-10,27,2);
+    ctx.fillStyle='#5B4BC4';ctx.font='18px sans-serif';wrapText(ctx,'规格：'+it.specName,tx,y+90,W-pad-tx-10,23,2);
+    ctx.fillStyle='#E23E58';ctx.font='bold 30px sans-serif';ctx.fillText('¥'+it.price,tx,y+150);
     y+=itemH;
   }
   const by=H-footH+14;
@@ -937,7 +959,7 @@ async function genLongPoster(){
   try{
     // 用Calc按勾选的收藏项算真实金额（含优惠/门槛/所选赠品），每页标同一份，避免只发一页时对不上
     const order=CALC.calcOrder(sel.map(f=>({price:f.price,qty:1})), SITE.promo||{}, state.giftId);
-    const PER=6,pages=Math.ceil(sel.length/PER);
+    const PER=8,pages=Math.ceil(sel.length/PER);
     posterPages=[];
     for(let i=0;i<pages;i++) posterPages.push(await drawLongPoster(sel.slice(i*PER,(i+1)*PER),i+1,pages,order,sel.length));
     posterIdx=0;showPoster();

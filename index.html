@@ -29,9 +29,9 @@
   "currenciesAccepted": "CNY"
 }
 </script>
-<link rel="stylesheet" href="styles.css?v=20261209153603-62b5c972">
-<script src="site.js?v=20261209153603-62b5c972"></script>
-<script src="products.js?v=20261209153603-62b5c972"></script>
+<link rel="stylesheet" href="styles.css?v=20261209153603-613ac5a8">
+<script src="site.js?v=20261209153603-613ac5a8"></script>
+<script src="products.js?v=20261209153603-613ac5a8"></script>
 </head>
 <body>
 
@@ -137,7 +137,7 @@
     <button class="btn-soft" id="loadMoreBtn" onclick="loadMore()">加载更多</button>
   </div>
   <div class="empty-state" id="emptyState" hidden>
-    <div class="es-emoji">🔎</div>
+    <svg class="ic es-icon"><use href="#i-search"/></svg>
     <p>没找到这款？换个词试试，或直接联系店主问～</p>
     <button class="btn-soft" onclick="openQQ()">联系店主</button>
   </div>
@@ -292,7 +292,7 @@
     <div class="poster-preview"><img id="posterImg" alt="咨询海报"></div>
     <div class="poster-actions">
       <button class="btn-primary btn-block" onclick="savePoster()"><svg class="ic"><use href="#i-down"/></svg> 保存图片</button>
-      <p class="save-hint">手机：长按上面的图片 → 存到相册；电脑：点保存自动下载</p>
+      <p class="save-hint"><span class="sh-mobile">长按上面的图片 → 存到相册，再发 QQ 给店主～</span><span class="sh-pc">点「保存图片」自动下载到电脑，再发 QQ 给店主～</span></p>
       <button class="btn-soft btn-block" onclick="copyQQ()"><svg class="ic"><use href="#i-copy"/></svg> 复制 QQ 号 <span id="posterQqNum"></span></button>
     </div>
   </div>
@@ -323,8 +323,8 @@
 
 <!-- 数据版本：改数据后手动 +1 可强制刷新 CDN 缓存 -->
 <script>window.DATA_VER = (window.PRODUCTS_VERSION||'v1');</script>
-<script src="calc.js?v=20261209153603-62b5c972"></script>
-<script src="app.js?v=20261209153603-62b5c972"></script>
+<script src="calc.js?v=20261209153603-613ac5a8"></script>
+<script src="app.js?v=20261209153603-613ac5a8"></script>
 <script>
 /* ---- 上新提示：破 CDN 缓存 + 不打断浏览 ----
    用一个带随机时间戳的请求读极轻量 version.json（CDN 必然回源拿最新），

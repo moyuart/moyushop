@@ -221,6 +221,7 @@ img{display:block;max-width:100%}
 .p-specnum{font-size:11px;color:var(--primary);background:var(--primary-l);padding:3px 8px;border-radius:8px;font-weight:600;white-space:nowrap}
 .empty-state{text-align:center;padding:70px 20px;color:var(--ink-2)}
 .es-emoji{font-size:44px;margin-bottom:10px}
+.empty-state .es-icon{width:52px;height:52px;stroke-width:1.6;color:var(--primary);margin-bottom:12px;opacity:.75}
 .empty-state p{margin-bottom:16px}
 .btn-soft{background:var(--primary-l);color:var(--primary);border:none;padding:10px 20px;border-radius:20px;font-weight:700;font-size:14px}
 .btn-soft:hover{background:var(--primary-l2)}
@@ -405,7 +406,7 @@ img{display:block;max-width:100%}
 .fi-thumb{width:76px;height:76px;object-fit:cover;border-radius:10px;flex-shrink:0;background:var(--bg-2)}
 .fi-info{min-width:0;flex:1;cursor:pointer}
 .fi-title{font-size:13px;font-weight:600;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.fi-spec{font-size:11.5px;color:var(--primary);margin-top:5px;background:var(--primary-l);padding:3px 8px;border-radius:7px;display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fi-spec{font-size:11.5px;color:var(--primary);margin-top:5px;background:var(--primary-l);padding:3px 8px;border-radius:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:break-all;max-width:100%;line-height:1.45}
 .fi-price{color:var(--price);font-weight:800;font-size:16px;margin-top:5px}
 .fi-del{background:none;border:none;color:var(--ink-3);font-size:22px;line-height:1;align-self:flex-start;padding:0 2px}
 .fi-del:hover{color:var(--price)}
@@ -485,6 +486,8 @@ img{display:block;max-width:100%}
 .poster-preview img{width:100%;border-radius:8px}
 .poster-actions{margin-top:14px;display:flex;flex-direction:column;gap:10px}
 .save-hint{font-size:11.5px;color:var(--ink-3);line-height:1.5}
+.save-hint .sh-pc{display:none}
+@media(min-width:721px){ .save-hint .sh-mobile{display:none} .save-hint .sh-pc{display:inline} }
 
 /* 灯箱 */
 .lightbox{position:fixed;inset:0;z-index:200;background:rgba(18,16,30,.92);display:flex;align-items:center;justify-content:center;padding:20px;touch-action:pan-y}
