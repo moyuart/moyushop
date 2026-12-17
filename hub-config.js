@@ -22,6 +22,7 @@ window.MOYU_HUB_CHANNELS = [
   { ch:'bili', name:'B站',    short:'B站',    color:'#FB7299' },
   { ch:'xy',   name:'闲鱼',   short:'闲鱼',   color:'#FFC300', textColor:'#7a5a00' },
   { ch:'dy',   name:'抖音',   short:'抖音',   color:'#161823' },
+  { ch:'sph',  name:'微信视频号', short:'视频号', color:'#07C160', cls:'ic-xhs' },
   { ch:'qq',   name:'QQ',     short:'QQ',     color:'#12B7F5' },
   { ch:'tb',   name:'贴吧',   short:'贴吧',   color:'#3385FF' },
   { ch:'db',   name:'豆瓣',   short:'豆瓣',   color:'#2E963F' }
