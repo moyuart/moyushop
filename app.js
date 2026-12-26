@@ -784,7 +784,7 @@ async function drawPoster(items, order){
       wrapText(ctx,giftTxt,pad,by+166,textMaxW,25,2);
     }
   }
-  return c.toDataURL('image/png');
+  return c.toDataURL('image/jpeg',0.8);
 }
 async function genPoster(){
   const p=PRODUCTS.find(x=>x.id===state.detailId); if(!p) return;
@@ -844,7 +844,7 @@ async function drawLongPoster(items, pageNo, totalPage, order, totalCount){
       wrapText(ctx,giftTxt,pad,by+168,textMaxW,25,2);
     }
   }
-  return c.toDataURL('image/png');
+  return c.toDataURL('image/jpeg',0.8);
 }
 
 /* ---------- 收藏页 ---------- */
@@ -1058,28 +1058,68 @@ function mimeFromName(name){
   if(/\.jpe?g$/i.test(name))return 'image/jpeg';
   if(/\.webp$/i.test(name))return 'image/webp';
   if(/\.gif$/i.test(name))return 'image/gif';
-  return 'image/png';
+  return 'image/jpeg';
 }
-/* 通用图片保存三层降级：① 手机 Web Share 带文件 → 系统「存储图像」直存相册；
-   ② Blob + <a download> 直接下载（PC/安卓浏览器）；③ 微信内置浏览器只能长按存相册 */
+function pickFilename(name,url){
+  if(/\.(png|jpe?g|webp|gif)$/i.test(name||''))return name;
+  const m=/\.(png|jpe?g|webp|gif)(\?|$)/i.exec(url||'');
+  return (name||'图片')+(m?'.'+m[1].toLowerCase():'.jpg');
+}
+function loadBlobImg(blob){
+  return new Promise((res,rej)=>{
+    const u=URL.createObjectURL(blob),im=new Image();
+    im.onload=()=>{URL.revokeObjectURL(u);res(im);};
+    im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('img fail'));};
+    im.src=u;
+  });
+}
+/* 分享被体积/尺寸挡住时：等比缩到宽≤640、长边≤4096 并重编码 JPEG 0.75，规格文字与价格仍清晰 */
+async function shrinkBlob(blob,maxW,maxH,quality){
+  try{
+    const im=await loadBlobImg(blob);
+    const w=im.naturalWidth||im.width,h=im.naturalHeight||im.height;
+    const s=Math.min(1,maxW/w,maxH/h);
+    const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w*s));c.height=Math.max(1,Math.round(h*s));
+    const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);
+    ctx.drawImage(im,0,0,c.width,c.height);
+    return dataUrlToBlob(c.toDataURL('image/jpeg',quality));
+  }catch(e){return null;}
+}
+async function tryShare(file,filename){
+  if(!navigator.share||!navigator.canShare)return 'unsupported';
+  try{
+    if(!navigator.canShare({files:[file]}))return 'too-big';
+    await navigator.share({files:[file],title:filename});
+    toast('已打开系统保存面板，点「存储图像」存入相册');
+    return 'ok';
+  }catch(e){ return e&&e.name==='AbortError'?'abort':'fail'; }
+}
+/* 通用图片保存：① 手机 Web Share 带文件（过大自动压缩重试）→ 系统「存储图像」直存相册；
+   ② Blob + <a download> 直接下载（PC/不支持分享的浏览器）；③ 微信内置浏览器只能长按存相册 */
 async function saveImageFile(url,name,fromPoster){
   const UA=navigator.userAgent||'',isWX=/MicroMessenger/i.test(UA),isMob=/Android|iPhone|iPad|iPod|Mobile/i.test(UA);
-  const filename=/\.(png|jpe?g|webp|gif)$/i.test(name)?name:(name||'图片')+'.png';
+  const filename=pickFilename(name,url);
   if(isWX&&isMob){ toast(fromPoster?'长按上方图片 → 存到相册（微信内请这样保存）':'长按图片 → 存到相册'); return; }
   // dataURL 同步转 Blob，保留用户点击手势（iOS Safari 要求 share 在用户激活窗口内调用）
   const blob=/^data:/i.test(url)?dataUrlToBlob(url):await urlToBlob(url);
   if(blob){
-    const file=typeof File==='function'?new File([blob],filename,{type:blob.type||mimeFromName(filename)}):null;
-    if(isMob&&file&&navigator.share&&navigator.canShare){
-      try{
-        if(navigator.canShare({files:[file]})){
-          await navigator.share({files:[file],title:filename});
-          toast('已打开系统保存面板，点「存储图像」存入相册');
-          return;
+    let finalBlob=blob;
+    if(isMob&&typeof File==='function'){
+      const makeFile=b=>new File([b],filename,{type:b.type||mimeFromName(filename)});
+      let r=await tryShare(makeFile(blob),filename);
+      if(r==='ok'||r==='abort')return;
+      // 详情页与收藏页统一走分享面板：若因体积/尺寸被拒，压缩后再试一次
+      if(r==='too-big'||r==='fail'){
+        toast('图有点大，正在优化后保存…');
+        const small=await shrinkBlob(blob,640,4096,0.75);
+        if(small&&small.size<blob.size){
+          finalBlob=small; // 即使分享仍不可用，下载也用更小的图
+          r=await tryShare(makeFile(small),filename);
+          if(r==='ok'||r==='abort')return;
         }
-      }catch(e){ if(e&&e.name==='AbortError')return; }
+      }
     }
-    const objUrl=URL.createObjectURL(blob);
+    const objUrl=URL.createObjectURL(finalBlob);
     const a=document.createElement('a');a.href=objUrl;a.download=filename;
     document.body.appendChild(a);a.click();document.body.removeChild(a);
     setTimeout(()=>URL.revokeObjectURL(objUrl),60000);
@@ -1097,7 +1137,7 @@ function saveImage(url,name){
 }
 function savePoster(){
   if(!posterPages.length)return;
-  saveImageFile(posterPages[posterIdx],'咨询图_'+(posterIdx+1)+'.png',true);
+  saveImageFile(posterPages[posterIdx],'咨询图_'+(posterIdx+1)+'.jpg',true);
 }
 /* ---------- 全屏灯箱：图片数组 + 索引，支持左右切换/手势/键盘 ---------- */
 let lbList=[], lbIdx=0;
