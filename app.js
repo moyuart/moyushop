@@ -747,9 +747,9 @@ async function tryDrawImg(ctx,url,x,y,w,h,cover){
 
 /* ---------- 咨询海报（当前商品选中的规格） ---------- */
 async function drawPoster(items, order){
-  // 并行预加载：商品图 + 二维码同时下载，不再每张串行等待
-  await preloadImgs([...items.map(it=>it.img), SITE.qr]);
-  const W=720, pad=36, headerH=140, itemH=210, footH=300;
+  // 并行预加载商品图（咨询图不画联系方式/二维码，避免买家转发被平台判引流）
+  await preloadImgs(items.map(it=>it.img));
+  const W=720, pad=36, headerH=140, itemH=210, footH=220;
   const H=headerH+items.length*itemH+footH;
   const c=document.createElement('canvas'); c.width=W; c.height=H;
   const ctx=c.getContext('2d');
@@ -769,11 +769,11 @@ async function drawPoster(items, order){
     ctx.fillStyle='#E23E58'; ctx.font='bold 36px sans-serif'; ctx.fillText('¥'+it.price,tx,y+170);
     y+=itemH;
   }
-  // 底部：金额明细 + QQ + 二维码（左右分栏：右侧固定留给二维码，左侧文字严格限宽）
+  // 底部：金额明细 + 中性引导语（不含 QQ 号/二维码，避免买家转发被平台判引流；联系方式走弹窗「复制 QQ 号」）
   const by=H-footH+8;
   ctx.fillStyle='#fff'; roundRect(ctx,pad-8,by,W-2*pad+16,footH-24,16); ctx.fill();
-  const qrX=W-pad-190, textMaxW=(qrX-16)-pad; // 文字最多画到二维码左侧再留16px，绝不重叠
-  fitText(ctx,'把这图发QQ给店主，说"图里这些我要"',pad,by+40,textMaxW,23,true,'#26233A');
+  const textMaxW=W-2*pad;
+  fitText(ctx,'选好款式后联系店主，按图上款式规格回复你',pad,by+40,textMaxW,23,true,'#26233A');
   if(order){
     fitText(ctx,'商品小计 ¥'+order.subtotalYuan+(order.appliedDiscount?' · '+order.appliedDiscount.label+' -¥'+order.discountYuan:''),pad,by+80,textMaxW,20,false,'#7C7791');
     fitText(ctx,'应付 ¥'+order.payableYuan,pad,by+126,textMaxW,36,true,'#E23E58');
@@ -784,9 +784,6 @@ async function drawPoster(items, order){
       wrapText(ctx,giftTxt,pad,by+166,textMaxW,25,2);
     }
   }
-  fitText(ctx,'QQ：'+(SITE.qq||'3998694209'),pad,by+224,textMaxW,32,true,'#5B4BC4');
-  if(SITE.qr){ await tryDrawImg(ctx,SITE.qr,qrX,by+20,190,190,false); }
-  fitText(ctx,'（截图发我，我按图上的款式和规格回复你）',pad,by+258,textMaxW,17,false,'#7C7791');
   return c.toDataURL('image/png');
 }
 async function genPoster(){
@@ -797,18 +794,20 @@ async function genPoster(){
   // 咨询图：该规格显示图就带自己的图；关了图/无图的规格才用主图替代（仅长图兜底）
   const mainImg=(p.images[0]||p.cover||'').replace('/thumb/','/full/');
   const items=idxs.map(i=>{ const s=p.specs[i]; const pic=specShowImg(s,p)?s.img:mainImg; return { img:pic, name:s.name, price:s.price }; });
-  toast('正在生成图片…');
+  let errMsg='';
+  genLoading(true,'poster');
   try{
     const url=await drawPoster(items, currentOrder());
     posterPages=[url]; posterIdx=0; showPoster();
-  }catch(e){ console.error(e); toast('图片生成失败，请重试'); }
+  }catch(e){ console.error(e); errMsg='图片生成失败，请重试'; }
+  finally{ genLoading(false,'poster',errMsg); }
 }
 
 /* ---------- 收藏长图（分页） ---------- */
 async function drawLongPoster(items, pageNo, totalPage, order, totalCount){
-  // 并行预加载：本页所有规格图 + 二维码同时下载
-  await preloadImgs([...items.map(it=>it.specImg||it.cover), SITE.qr]);
-  const W=720,pad=30,headerH=130,itemH=190,footH=300;
+  // 并行预加载本页规格图（同咨询图：不画联系方式/二维码）
+  await preloadImgs(items.map(it=>it.specImg||it.cover));
+  const W=720,pad=30,headerH=130,itemH=190,footH=220;
   const H=headerH+items.length*itemH+footH;
   const c=document.createElement('canvas'); c.width=W;c.height=H;
   const ctx=c.getContext('2d');
@@ -831,23 +830,20 @@ async function drawLongPoster(items, pageNo, totalPage, order, totalCount){
   }
   const by=H-footH+14;
   ctx.fillStyle='#fff';roundRect(ctx,pad-6,by,W-2*pad+12,footH-20,14);ctx.fill();
-  // 左右分栏：左侧文字区固定宽度，右侧留给二维码，两者绝不重叠
-  const qrX=W-pad-150, textMaxW=(qrX-16)-pad; // 文字最多画到二维码左侧再留16px
-  fitText(ctx,totalPage>1?'把这几张图发QQ给店主，说"图里这些我都要"':'把这张图发QQ给店主，说"图里这些我都要"',pad,by+40,textMaxW,23,true,'#26233A');
+  // 不含 QQ 号/二维码，文字占满整行；联系方式走弹窗「复制 QQ 号」
+  const textMaxW=W-2*pad;
+  fitText(ctx,totalPage>1?('按图里的款式规格联系店主（第'+pageNo+'/'+totalPage+'张）'):'按图里的款式规格联系店主',pad,by+38,textMaxW,23,true,'#26233A');
   // 真实金额明细（每页同一份合计）—— 各行独立、限宽，杜绝大字长串越界
   if(order){
-    ctx.fillStyle='#7C7791';ctx.font='20px sans-serif';
-    fitText(ctx,'共 '+(totalCount||items.length)+' 件 · 商品小计 ¥'+order.subtotalYuan+(order.appliedDiscount?' · '+order.appliedDiscount.label+' -¥'+order.discountYuan:''),pad,by+82,textMaxW,20,false,'#7C7791');
-    fitText(ctx,'应付总价 ¥'+order.payableYuan,pad,by+134,textMaxW,42,true,'#E23E58');
+    fitText(ctx,'共 '+(totalCount||items.length)+' 件 · 商品小计 ¥'+order.subtotalYuan+(order.appliedDiscount?' · '+order.appliedDiscount.label+' -¥'+order.discountYuan:''),pad,by+80,textMaxW,20,false,'#7C7791');
+    fitText(ctx,'应付总价 ¥'+order.payableYuan,pad,by+132,textMaxW,42,true,'#E23E58');
     if(order.giftEligible){
       // 买家已选赠品则显示其真实标题；仅达标未选则提示去选。限宽换行，展示完整不截断
       const giftTxt = order.gift ? ('已选赠品：'+order.gift.name) : '已达满赠 · 可任选 1 份赠品';
       ctx.font='bold 19px sans-serif'; ctx.fillStyle='#C2356B';
-      wrapText(ctx,giftTxt,pad,by+170,textMaxW,25,2);
+      wrapText(ctx,giftTxt,pad,by+168,textMaxW,25,2);
     }
   }
-  fitText(ctx,'QQ：'+(SITE.qq||'3998694209'),pad,by+216,textMaxW,34,true,'#5B4BC4');
-  if(SITE.qr){ await tryDrawImg(ctx,SITE.qr,qrX,by+30,150,150,false); }
   return c.toDataURL('image/png');
 }
 
@@ -958,7 +954,8 @@ function toggleFavAll(checked){
 }
 async function genLongPoster(){
   const sel=FAVS.filter(f=>favSelected.has(f.key));if(!sel.length){toast('先勾选想咨询的款式');return;}
-  toast('正在生成长图…');
+  let errMsg='';
+  genLoading(true,'long');
   try{
     // 用Calc按勾选的收藏项算真实金额（含优惠/门槛/所选赠品），每页标同一份，避免只发一页时对不上
     const order=CALC.calcOrder(sel.map(f=>({price:f.price,qty:1})), SITE.promo||{}, state.giftId);
@@ -967,7 +964,8 @@ async function genLongPoster(){
     posterPages=[];
     for(let i=0;i<pages;i++) posterPages.push(await drawLongPoster(sel.slice(i*PER,(i+1)*PER),i+1,pages,order,sel.length));
     posterIdx=0;showPoster();
-  }catch(e){console.error(e);toast('长图生成失败，请重试');}
+  }catch(e){console.error(e);errMsg='长图生成失败，请重试';}
+  finally{ genLoading(false,'long',errMsg); }
 }
 
 /* ---------- 海报弹窗 ---------- */
@@ -977,7 +975,7 @@ function showPoster(){
   const nav=document.getElementById('posterNav'); if(nav)nav.hidden=!multi;
   setText('posterPageInfo',`${posterIdx+1} / ${posterPages.length}`);
   const tip=document.getElementById('posterTip');
-  if(tip)tip.textContent=multi?`共 ${posterPages.length} 张，逐张保存后一起发 QQ`:'保存后发 QQ 给店主，一句"我要图里这些"就行～';
+  if(tip)tip.textContent=multi?`共 ${posterPages.length} 张，逐张保存后一起联系店主`:'保存后联系店主，一句"我要图里这些"就行～';
   openModal('posterModal');
 }
 function posterPage(d){
@@ -1041,18 +1039,65 @@ function switchUnzip(t){
   document.getElementById('utabPc').classList.toggle('active',t==='pc');
   document.getElementById('utabMobile').classList.toggle('active',t==='mobile');
 }
+function dataUrlToBlob(du){
+  const m=/^data:([^;,]+)?(;base64)?,([\s\S]*)$/.exec(du);
+  if(!m)return null;
+  const type=m[1]||'image/png',data=m[3];
+  try{
+    if(m[2]){const bin=atob(data),arr=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);return new Blob([arr],{type});}
+    return new Blob([decodeURIComponent(data)],{type});
+  }catch(e){return null;}
+}
+async function urlToBlob(url){
+  if(url instanceof Blob)return url;
+  if(/^data:/i.test(url))return dataUrlToBlob(url);
+  try{const r=await fetch(url,{mode:'cors'});if(r.ok)return await r.blob();}catch(e){}
+  return null;
+}
+function mimeFromName(name){
+  if(/\.jpe?g$/i.test(name))return 'image/jpeg';
+  if(/\.webp$/i.test(name))return 'image/webp';
+  if(/\.gif$/i.test(name))return 'image/gif';
+  return 'image/png';
+}
+/* 通用图片保存三层降级：① 手机 Web Share 带文件 → 系统「存储图像」直存相册；
+   ② Blob + <a download> 直接下载（PC/安卓浏览器）；③ 微信内置浏览器只能长按存相册 */
+async function saveImageFile(url,name,fromPoster){
+  const UA=navigator.userAgent||'',isWX=/MicroMessenger/i.test(UA),isMob=/Android|iPhone|iPad|iPod|Mobile/i.test(UA);
+  const filename=/\.(png|jpe?g|webp|gif)$/i.test(name)?name:(name||'图片')+'.png';
+  if(isWX&&isMob){ toast(fromPoster?'长按上方图片 → 存到相册（微信内请这样保存）':'长按图片 → 存到相册'); return; }
+  // dataURL 同步转 Blob，保留用户点击手势（iOS Safari 要求 share 在用户激活窗口内调用）
+  const blob=/^data:/i.test(url)?dataUrlToBlob(url):await urlToBlob(url);
+  if(blob){
+    const file=typeof File==='function'?new File([blob],filename,{type:blob.type||mimeFromName(filename)}):null;
+    if(isMob&&file&&navigator.share&&navigator.canShare){
+      try{
+        if(navigator.canShare({files:[file]})){
+          await navigator.share({files:[file],title:filename});
+          toast('已打开系统保存面板，点「存储图像」存入相册');
+          return;
+        }
+      }catch(e){ if(e&&e.name==='AbortError')return; }
+    }
+    const objUrl=URL.createObjectURL(blob);
+    const a=document.createElement('a');a.href=objUrl;a.download=filename;
+    document.body.appendChild(a);a.click();document.body.removeChild(a);
+    setTimeout(()=>URL.revokeObjectURL(objUrl),60000);
+    toast(isMob?'已开始保存，可在「文件/下载」查看；若没弹出请长按图片存相册':'已开始下载');
+    return;
+  }
+  const a=document.createElement('a');a.href=url;a.download=filename;a.target='_blank';
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  toast('已开始保存（手机若未下载，可长按图片存到相册）');
+}
 function saveUnzip(){ saveImage((SITE.unzip&&SITE.unzip[unzipKind])||'', '解压教程-'+unzipKind); }
 function saveImage(url,name){
   if(!url){ toast('图片地址为空'); return; }
-  const a=document.createElement('a');a.href=url;a.download=name;a.target='_blank';
-  document.body.appendChild(a);a.click();document.body.removeChild(a);
-  toast('已开始保存（手机若未下载，可长按图片保存到相册）');
+  saveImageFile(url,name||'图片',false);
 }
 function savePoster(){
   if(!posterPages.length)return;
-  const a=document.createElement('a');a.href=posterPages[posterIdx];a.download='咨询图_'+(posterIdx+1)+'.png';
-  document.body.appendChild(a);a.click();document.body.removeChild(a);
-  toast('已下载（手机请长按图片存相册）');
+  saveImageFile(posterPages[posterIdx],'咨询图_'+(posterIdx+1)+'.png',true);
 }
 /* ---------- 全屏灯箱：图片数组 + 索引，支持左右切换/手势/键盘 ---------- */
 let lbList=[], lbIdx=0;
@@ -1096,10 +1141,37 @@ function closeLightbox(){ const l=document.getElementById('lightbox');if(l)l.hid
     }
   },{passive:true});
 })();
-let toastTimer=null;
+let toastTimer=null,toastBusyFlag=false;
 function toast(msg){
   const el=document.getElementById('toast');if(!el)return;
   el.textContent=msg;el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.hidden=true,2300);
+}
+/* 生成中常驻轻提示：不自动消失，生成结束由 toastBusyEnd 关闭或换成结果提示 */
+function toastBusy(msg){
+  const el=document.getElementById('toast');if(!el)return;
+  toastBusyFlag=true;clearTimeout(toastTimer);el.textContent=msg;el.hidden=false;
+}
+function toastBusyEnd(msg){
+  toastBusyFlag=false;
+  if(msg)toast(msg);
+  else{const el=document.getElementById('toast');if(el)el.hidden=true;}
+}
+/* 生成按钮防连点 + loading 文案，结束后恢复原按钮状态 */
+function genLoading(on,which,endMsg){
+  const ids=which==='long'?['genLongBtn']:['genBtn','genBtnM'];
+  ids.forEach(id=>{
+    const b=document.getElementById(id);if(!b)return;
+    if(on){
+      if(b.dataset.orig===undefined)b.dataset.orig=b.innerHTML;
+      b.disabled=true;b.classList.add('btn-loading');b.textContent='生成中，请稍候…';
+    }else{
+      b.classList.remove('btn-loading');
+      if(b.dataset.orig!==undefined){b.innerHTML=b.dataset.orig;delete b.dataset.orig;}
+      b.disabled=which==='long'?!favSelected.size:!state.selectedSpecs.size;
+    }
+  });
+  if(on)toastBusy(which==='long'?'正在生成咨询长图，请耐心等一下～':'正在生成咨询图，请耐心等一下～');
+  else toastBusyEnd(endMsg);
 }
 function esc(s){ return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 function imgErr(el){

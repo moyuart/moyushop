@@ -498,6 +498,10 @@ img{display:block;max-width:100%}
 .save-hint{font-size:11.5px;color:var(--ink-3);line-height:1.5}
 .save-hint .sh-pc{display:none}
 @media(min-width:721px){ .save-hint .sh-mobile{display:none} .save-hint .sh-pc{display:inline} }
+.poster-actions .btn-copy-qq{background:var(--primary-l);color:var(--primary);border:1px solid rgba(91,75,196,.22);font-weight:700}
+.btn-loading{opacity:.86;cursor:wait}
+.btn-loading::before{content:'';display:inline-block;width:13px;height:13px;margin-right:7px;vertical-align:-2px;border:2px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;animation:moyu-spin .7s linear infinite}
+@keyframes moyu-spin{to{transform:rotate(360deg)}}
 
 /* 灯箱 */
 .lightbox{position:fixed;inset:0;z-index:200;background:rgba(18,16,30,.92);display:flex;align-items:center;justify-content:center;padding:20px;touch-action:pan-y}

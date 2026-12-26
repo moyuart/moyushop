@@ -29,9 +29,9 @@
   "currenciesAccepted": "CNY"
 }
 </script>
-<link rel="stylesheet" href="styles.css?v=20261212144302-6e035347">
-<script src="site.js?v=20261212144302-6e035347"></script>
-<script src="products.js?v=20261212144302-6e035347"></script>
+<link rel="stylesheet" href="styles.css?v=20261212144302-686d08ae">
+<script src="site.js?v=20261212144302-686d08ae"></script>
+<script src="products.js?v=20261212144302-686d08ae"></script>
 </head>
 <body>
 
@@ -285,15 +285,15 @@
   <div class="box poster-box">
     <button class="box-close" onclick="closeModal('posterModal')" aria-label="关闭"><svg class="ic"><use href="#i-close"/></svg></button>
     <h3>这张图上有你选的款式</h3>
-    <p class="poster-tip" id="posterTip">保存后发 QQ 给店主，一句"我要图里这些"就行～</p>
+    <p class="poster-tip" id="posterTip">保存后联系店主，一句"我要图里这些"就行～</p>
     <div class="poster-nav" id="posterNav" hidden>
       <button onclick="posterPage(-1)">‹ 上一张</button><span id="posterPageInfo"></span><button onclick="posterPage(1)">下一张 ›</button>
     </div>
     <div class="poster-preview"><img id="posterImg" alt="咨询海报"></div>
     <div class="poster-actions">
       <button class="btn-primary btn-block" onclick="savePoster()"><svg class="ic"><use href="#i-down"/></svg> 保存图片</button>
-      <p class="save-hint"><span class="sh-mobile">长按上面的图片 → 存到相册，再发 QQ 给店主～</span><span class="sh-pc">点「保存图片」自动下载到电脑，再发 QQ 给店主～</span></p>
-      <button class="btn-soft btn-block" onclick="copyQQ()"><svg class="ic"><use href="#i-copy"/></svg> 复制 QQ 号 <span id="posterQqNum"></span></button>
+      <p class="save-hint"><span class="sh-mobile">点「保存图片」直接存相册；若没弹出保存窗，长按上面的图片保存～</span><span class="sh-pc">点「保存图片」自动下载到电脑，再联系店主～</span></p>
+      <button class="btn-soft btn-block btn-copy-qq" onclick="copyQQ()"><svg class="ic"><use href="#i-copy"/></svg> 复制 QQ 号去联系店主 <span id="posterQqNum"></span></button>
     </div>
   </div>
 </div>
@@ -323,8 +323,8 @@
 
 <!-- 数据版本：改数据后手动 +1 可强制刷新 CDN 缓存 -->
 <script>window.DATA_VER = (window.PRODUCTS_VERSION||'v1');</script>
-<script src="calc.js?v=20261212144302-6e035347"></script>
-<script src="app.js?v=20261212144302-6e035347"></script>
+<script src="calc.js?v=20261212144302-686d08ae"></script>
+<script src="app.js?v=20261212144302-686d08ae"></script>
 <script>
 /* ---- 上新提示：破 CDN 缓存 + 不打断浏览 ----
    用一个带随机时间戳的请求读极轻量 version.json（CDN 必然回源拿最新），
