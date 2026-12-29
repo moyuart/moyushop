@@ -1,10 +1,10 @@
-// 店铺配置（本地后台导出 2026/12/9 15:32:49）
+// 店铺配置（本地后台导出 2026/12/29 21:59:07）
 window.SITE = {
  "shopName": "墨鱼爱炖肉",
  "slogan": "二次元高清图包 · 超全同人素材",
  "qq": "3998694209",
  "qr": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/guide/qq%E4%BA%8C%E7%BB%B4%E7%A0%81.webp",
- "notice": "闲鱼同名店开张啦～ 首次购买先看顶上的选包和解压教程。",
+ "notice": "闲鱼同名店开张啦～ 首次购买请看选包和解压教程。",
  "noticeLinkText": "新手必看 ›",
  "buyGuide": {
   "title": "新手怎么买？3 步搞定",
@@ -24,7 +24,7 @@ window.SITE = {
    }
   ]
  },
- "updateDate": "2026-12-09",
+ "updateDate": "2026-12-29",
  "unzip": {
   "pc": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/guide/%E8%A7%A3%E5%8E%8B%E6%95%99%E7%A8%8B-%E7%94%B5%E8%84%91.webp",
   "mobile": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/guide/%E8%A7%A3%E5%8E%8B%E6%95%99%E7%A8%8B-%E6%89%8B%E6%9C%BA.webp"
@@ -98,6 +98,24 @@ window.SITE = {
      "name": "【548张】赠品四（任选其一）",
      "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/gift/gift_gmwspb8gt_3.webp",
      "qty": 99
+    },
+    {
+     "id": "gmy8rpe0u_1",
+     "name": "【356张】赠品五（任选其一）",
+     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/gift/gift_gmy8rpe0u_1.webp",
+     "qty": 10
+    },
+    {
+     "id": "gmy8rqk3a_2",
+     "name": "【437张】赠品六（任选其一）",
+     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/gift/gift_gmy8rqk3a_2.webp",
+     "qty": 10
+    },
+    {
+     "id": "gmy8rrf8u_3",
+     "name": "【399张】赠品七（任选其一）",
+     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/gift/gift_gmy8rrf8u_3.webp",
+     "qty": 10
     }
    ]
   }
