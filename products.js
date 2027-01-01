@@ -1,5 +1,5 @@
 // 商品数据（本地后台导出 2026/12/29 21:58:58）
-window.PRODUCTS_VERSION="20261229215858";
+window.PRODUCTS_VERSION="20270101081243";
 window.PRODUCTS = [
  {
   "id": 2,
@@ -151,7 +151,7 @@ window.PRODUCTS = [
   "goodsId": "1063187013104",
   "title": "鸣潮全女17高质量全彩无字同人",
   "detail": "规格介绍：\n大部分是ai介意勿拍！高清全彩，风格不一不止封面，\n规格上标的数字即为图数量，有的包含动态，数量不一随机掉落\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 6,
+  "price": 5,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/005_m01.webp",
   "images": [
@@ -164,119 +164,119 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【592】长离",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【423】吟霖",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【304】守岸人",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s03.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【601】椿",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s04.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【768】今汐",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s05.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【632】桃祈",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s06.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【540】秧秧",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s07.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【716】女漂泊者",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s08.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【717】白芷",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s09.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【282】折枝",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s10.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【338】鉴心",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s11.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【169】灯灯",
-    "price": 6,
+    "price": 5,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s12.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【774】菲比",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s13.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【870】珂莱塔",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s14.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【1201】赞妮",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s15.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【805】坎特雷拉",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s16.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【497】卡提西娅",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/005_s17.webp",
     "hasImg": false,
     "showImg": false
@@ -290,7 +290,7 @@ window.PRODUCTS = [
   "goodsId": "1063186773355",
   "title": "1月新妖精的尾巴纳兹/格雷/拉克萨斯高质量高清",
   "detail": "全彩精美同人收录\nbl向！详细介绍请看图文！\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n其他动漫可见主页上新专题-热门动漫人物合集下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 14,
+  "price": 13,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/006_m07.webp",
   "images": [
@@ -307,21 +307,21 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【922+15】格雷-妖尾",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/006_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【918+23】纳兹-妖尾",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/006_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1492+10】拉克萨斯-妖尾",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/006_s03.webp",
     "hasImg": true,
     "showImg": true
@@ -334,7 +334,7 @@ window.PRODUCTS = [
   "goodsId": "1061380031379",
   "title": "热门日漫番剧全女高品质高清同人设计",
   "detail": "规格及简介：\n[hot]前34个规格全ai二创介意勿拍！高品质高清全彩无字，风格不一不止封面！\n规格【】里数字即为图数量，少量含动态，数量不一随机掉落！\n[hot]！需要全画师的，非ai带字本子（黑白全彩混合，基本全汉化+少量未汉化），\n直接翻到规格最后自选，规格【】里数字即为本数量！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 6,
+  "price": 5,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/007_m01.webp",
   "images": [
@@ -349,238 +349,238 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【157p】预览试看（部分封面图）",
-    "price": 6,
+    "price": 5,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s46.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【725p】娜美(海）",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【632p】波雅汉库克(海）",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【553p】妮可罗宾(海）",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【521p】薇薇​​(海）",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【737p】白星​​(海）",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【306p】大和​(海）",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【714p】乌塔​​(海）",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【365p】佩罗娜​​(海）",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【548p】​​春野樱(火)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【524】纲手(火)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s11.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【419】雏田(火)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s12.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【633】美冥(火)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s13.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【374p】小南(火)",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【399p】井野​​(火)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s15.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【656p】祢豆子(鬼灭)",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s16.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【431p】甘露寺蜜(鬼灭)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s17.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【518p】蝴蝶忍(鬼灭)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s18.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【382p】香奈乎​​(鬼灭)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s19.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【387p】珠世​​(鬼灭)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s20.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【484p】daki姬(鬼灭)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s21.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【800p】釘崎野薔薇(咒)",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s22.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【329p】禅院真希(咒)",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s23.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【301p】三轮霞(咒)",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s24.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【346p】冥冥​​(咒)",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s25.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【414p】庵歌姬(咒)",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s26.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【353p】硝子​​(咒)",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s27.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【878p】约尔(间谍过家）",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s28.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【423p】金克丝(双城）",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s29.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【564p】忍野忍(物语)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s30.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【587p】羽川翼(物语)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s31.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【743p】战场原黑仪(物语)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s32.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【730p】牧濑红莉栖(命运石)",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s33.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【2149P】青恋全8女赠1",
-    "price": 20,
+    "price": 19,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s34.webp",
     "hasImg": true,
     "showImg": true
@@ -594,63 +594,63 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【265本】EVA新世纪",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s36.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【145本】碧蓝航线",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s37.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【122本】电锯人",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s38.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【163本】鬼灭之刃",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s39.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【337本】明日方舟",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s40.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【117本】死神",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s41.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【178本】火影",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s42.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【282本】海贼王",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s43.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【145本】葬送的芙莉莲",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s44.webp",
     "hasImg": true,
     "showImg": true
@@ -663,7 +663,7 @@ window.PRODUCTS = [
   "goodsId": "1063186285412",
   "title": "1月新航海王特拉法尔加罗/索隆/罗罗诺亚佐罗",
   "detail": "高质量高清全彩精美同人收录\nbl向！详细介绍请看图文！\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n其他游戏可见主页合集下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 12,
+  "price": 11,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/008_m01.webp",
   "images": [
@@ -679,14 +679,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【492+2】特拉法尔加罗-海贼王",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/008_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1666+14】索隆佐罗-海贼王",
-    "price": 18,
+    "price": 17,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/008_s02_20261126-230035-556-8.webp",
     "hasImg": true,
     "showImg": true
@@ -699,7 +699,7 @@ window.PRODUCTS = [
   "goodsId": "1063185957569",
   "title": "游戏原神少年正太组高质量精美设计插画素材",
   "detail": "详细介绍请看图文！需要其他人物可见主页/咨询店主帮找～\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 9,
+  "price": 8,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/009_m01.webp",
   "images": [
@@ -716,91 +716,91 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "【320+8】米提亚",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s01_20261229-215334-393-3.webp",
     "hasImg": true,
     "isNew": true
    },
    {
     "name": "【890+9】洛恩",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s01_20261209-153511-879-3.webp",
     "hasImg": true,
     "isNew": true
    },
    {
     "name": "颜色:【559+3】1月新杜林",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【857+12】1月新雷泽",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1575+19】1月新五郎",
-    "price": 18,
+    "price": 17,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【517+27】魈",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【753+12】枫原/万叶",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【772+30+2音】散兵",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1060p+18】赛诺",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1193p+10】基尼奇",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1395+32】温迪",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【595+8】阿贝多",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【771+11】提纳里",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/009_s11.webp",
     "hasImg": true,
     "showImg": true
@@ -814,7 +814,7 @@ window.PRODUCTS = [
   "goodsId": "1064131312524",
   "title": "1月新未定左然高质量高清全彩精美同人收录",
   "detail": "bl向，拍下可免拼！详细介绍请看图文！\n其他游戏可见主页合集下/咨询店主\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 8,
+  "price": 7,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/010_m01.webp",
   "images": [
@@ -829,7 +829,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "默认款（详情咨询）",
-    "price": 8,
+    "price": 7,
     "img": "",
     "hasImg": false,
     "showImg": false
@@ -843,7 +843,7 @@ window.PRODUCTS = [
   "goodsId": "1064131188738",
   "title": "崩坏星穹铁道高质量高清全彩精美同人设计",
   "detail": "介绍以图上为准哦！需要其他人物可见主页-角色包分类下/咨询店主帮找～\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 6,
+  "price": 5,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/011_m01.webp",
   "images": [
@@ -867,7 +867,7 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【9月新1004+23】万敌",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s24.webp",
     "hasImg": true,
     "showImg": true,
@@ -875,7 +875,7 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【4月新450+13】白厄",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s10.webp",
     "hasImg": true,
     "showImg": true,
@@ -883,7 +883,7 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【587p】10月新砂金",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s25.webp",
     "hasImg": true,
     "showImg": true,
@@ -891,154 +891,154 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【86】白厄",
-    "price": 6,
+    "price": 5,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【272+6】万敌",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【331+20】景元",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【258+30】星期日",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【438+2】砂金",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【414+5】丹恒饮月",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s09_20261126-225708-880-2.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【336+15】真理医生",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【127+7】刃",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s11_20261126-225659-808-1.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【493+6】杰帕德",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【5月新312+24】刃",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s11.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【744+26】穹",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s12.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【542+24】桑博",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s13.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【624+12】加拉赫",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【173+9】那刻夏",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s15.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【471+17】波提欧",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s16.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【548+9】椒丘",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s17.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【312+11】瓦尔特杨",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s18.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【554+8】貊泽",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s19.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【507+10】卢卡",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s20.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【523+12】彦卿",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s21.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【254+2】银枝",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s22.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【164+2】罗刹",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/011_s23.webp",
     "hasImg": true,
     "showImg": true
@@ -1113,7 +1113,7 @@ window.PRODUCTS = [
   "goodsId": "1063184817855",
   "title": "836图+12视频DC美漫超人卡拉克高质量高清全彩精美同人收录",
   "detail": "bl向，拍下可免拼！详细介绍请看图文！\n！发纯子压缩包！需要解压！手机/电脑等请自备解压软件比如解压专家！\n其他动漫可见主页合集下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 13,
+  "price": 12,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/014_m01.webp",
   "images": [
@@ -1127,7 +1127,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "默认款（详情咨询）",
-    "price": 13,
+    "price": 12,
     "img": "",
     "hasImg": false,
     "showImg": false
@@ -1141,7 +1141,7 @@ window.PRODUCTS = [
   "goodsId": "1061378883241",
   "title": "国漫7人气主角高质量全彩精美同人设计",
   "detail": "介绍以图上为准哦\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 5,
+  "price": 4,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/015_m01.webp",
   "images": [
@@ -1157,56 +1157,56 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【800】全7人",
-    "price": 19,
+    "price": 18,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/015_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【236】石昊",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/015_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【189】林七夜",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/015_s03.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【104】罗峰",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/015_s04.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【95】霍雨浩",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/015_s05.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【83】萧炎",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/015_s06.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【58】唐三",
-    "price": 6,
+    "price": 5,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/015_s07.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【35】叶凡",
-    "price": 5,
+    "price": 4,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/015_s08.webp",
     "hasImg": false,
     "showImg": false
@@ -1220,7 +1220,7 @@ window.PRODUCTS = [
   "goodsId": "1062183634197",
   "title": "12月新犬夜叉全3高质量高清全彩精美同人设计图源文件",
   "detail": "简介：详细介绍请看图文！bl向,如图包含不同动作及表情，不止封面！\n其他动漫可见主页上新专题下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 9,
+  "price": 8,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/016_m01.webp",
   "images": [
@@ -1237,14 +1237,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1408p】犬夜叉+少量钢牙",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/016_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【417p】殺生丸",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/016_s02.webp",
     "hasImg": true,
     "showImg": true
@@ -1519,7 +1519,7 @@ window.PRODUCTS = [
   "goodsId": "1061377711140",
   "title": "（有赠品）偶像梦幻祭全男高质量高清全彩同人设计图",
   "detail": "介绍以图上为准哦，拍任意规格都赠一混合包（包含约20人）！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 8,
+  "price": 7,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/023_m01.webp",
   "images": [
@@ -1536,105 +1536,105 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【708】涟纯",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【536】天城一彩",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【421】守泽千秋",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【421】南云铁虎",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【318+8】明星昴流",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【318+1】天城燐音",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【302+8】冰鹰北斗",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【218】衣更真绪",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【190】濑名泉",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【127】葵日向",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【167】游木真+影片美伽",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s11.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【153】天满光+白鸟蓝良",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s12.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【121】仙石忍+鬼龙红郎",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s13.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【127】春川宙+姬宫桃李+大神晃牙",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【181】其他约10人",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/023_s15.webp",
     "hasImg": true,
     "showImg": true
@@ -1678,7 +1678,7 @@ window.PRODUCTS = [
   "goodsId": "1064129228286",
   "title": "25年11月新1300+深空沈星回高质量高清全彩同人",
   "detail": "（有赠品）\n25年全新，拍任意规格都赠一个深空插画包！\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n介绍以图上为准哦，手机/电脑通用！需要24年的合集可见主页/咨询店主帮找～\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 13,
+  "price": 12,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/025_m01.webp",
   "images": [
@@ -1692,14 +1692,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【582+10】无倾向沈单人",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/025_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【695+21】bl沈",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/025_s02.webp",
     "hasImg": false,
     "showImg": false
@@ -1766,7 +1766,7 @@ window.PRODUCTS = [
   "goodsId": "1062181798270",
   "title": "体育+全服游戏高质量高清全彩精美同人设计素材",
   "detail": "！发子压缩包！需要解压！请自备解压软件比如解压专家！\n简介：详细介绍请看图文！bl向,如图包含不同动作及表情，不止封面！\n其他游戏可见主页上新专题下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 9,
+  "price": 8,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/028_m01.webp",
   "images": [
@@ -1790,105 +1790,105 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【521p】主角Ace艾斯",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【676+3】橄榄球Derek德雷克",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【611p】摔跤手Bryce布莱斯",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【845+5】排球Yuuto悠斗",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【876p】游泳Avan阿万",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【965p】足球Leo雷欧",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【437+1】篮球Zayne赞因",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【336+4】男主Tomoki有树-fs",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1297+14】老板Rald​拉尔德",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【763+11】红发Kovit科维特",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s11.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【489+9】双胞胎哥Oki​奥基",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s12.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【470+9】双胞胎弟Okan奥坎",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s13.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【413+12】大学生Sota苏打​",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【297+10】失忆男子Lenga伦加",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s15.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【151+11】模特Remi雷米",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s16.webp",
     "hasImg": true,
     "showImg": true
@@ -1930,7 +1930,7 @@ window.PRODUCTS = [
   "goodsId": "1061376135923",
   "title": "2月新阴阳师/决战平安京高质量高清全彩精美同人收录",
   "detail": "个规格包含其他全部规格，包内目录详情看图！内赠一个415p插画包（可做头像/手机壁纸）！\n简介：产品介绍请看图文！bl向,如图包含不同动作及表情，不止封面！\n其他游戏同人可见主页合集下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 7,
+  "price": 6,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/031_m01.webp",
   "images": [
@@ -1947,42 +1947,42 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1603p含赠】阴阳师全男约20人",
-    "price": 20,
+    "price": 19,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/031_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【331p】阿修罗",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/031_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【186p+1mp4】须佐",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/031_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【171p】ssr山风+初翎山风",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/031_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【158p】荒川愚人節",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/031_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【121p】平安京悟空",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/031_s06.webp",
     "hasImg": true,
     "showImg": true
@@ -1995,7 +1995,7 @@ window.PRODUCTS = [
   "goodsId": "1062181154289",
   "title": "超全明日方舟全24男高质量全彩同人设计",
   "detail": "！详细介绍请划到底部，翻看说明图！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 5,
+  "price": 4,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/032_m01.webp",
   "images": [
@@ -2012,147 +2012,147 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【225p】26.01新-狼卫",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【770+14】哞",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【469+20】阿",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【397+1】多bg安塞尔",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【396】龙舌兰",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【325】万顷",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【286+3】拜松",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【265】炎客",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【260】棘刺",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【258】玛恩纳",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【250】重岳",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s11.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【227】白铁",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s12.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【231+4】多bg水月",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s13.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【210】布洛卡",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【156】赫德雷",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s15.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【153】银灰",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s16.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【150】逻各斯",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s17.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【148】角峰",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s18.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【72】博&白垩+黑键",
-    "price": 5,
+    "price": 4,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s19.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【122】左乐+乌尔比安",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s20.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【131】断崖+奥达+孑",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/032_s21.webp",
     "hasImg": true,
     "showImg": true
@@ -2165,7 +2165,7 @@ window.PRODUCTS = [
   "goodsId": "1063182497098",
   "title": "超全鸣潮高质量高清全彩精美同人设计",
   "detail": "介绍以图上为准哦！需要其他人物可见主页-角色包分类下/咨询店主帮找～\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 6,
+  "price": 5,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/033_m01.webp",
   "images": [
@@ -2182,21 +2182,21 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "【395p+11】仇远",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s01_20261130-110507-480-1.webp",
     "hasImg": true,
     "isNew": true
    },
    {
     "name": "【652p】景燃",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s02_20261130-110648-284-2.webp",
     "hasImg": true,
     "isNew": true
    },
    {
     "name": "颜色:【9月新736+7】布兰特",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s02.webp",
     "hasImg": true,
     "showImg": true,
@@ -2204,7 +2204,7 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【9月新332+3】伤痕",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s01.webp",
     "hasImg": true,
     "showImg": true,
@@ -2212,63 +2212,63 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【4月新393+3】bl男漂泊",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【4月新371+4】忌炎",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【389+2v+2a】忌炎",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s05_20261126-225915-925-4.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【396】布兰特",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【208+1asmr】伤痕",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【212+2】相里要",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【352+2】卡卡罗",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s09_20261126-225851-574-3.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【502+12】凌阳",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【162】男漂泊bl+bg",
-    "price": 6,
+    "price": 5,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/033_s11.webp",
     "hasImg": true,
     "showImg": true
@@ -2313,7 +2313,7 @@ window.PRODUCTS = [
   "goodsId": "1063182249043",
   "title": "全服+运动游戏高质量高清全彩精美同人设计素材",
   "detail": "简介：\n！详情介绍请翻看图上说明！拍下默认已看！\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n！其他游戏同人可见主页分类下或咨询店主！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 9,
+  "price": 8,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/035_m01.webp",
   "images": [
@@ -2336,105 +2336,105 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【336+4】男主Tomoki 有树",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1297+14】老板Rald​拉尔德",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【763+11】红发Kovit科维特",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【489+9】双胞胎哥Oki​奥基",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【470+9】双胞胎弟Okan奥坎",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s06.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【413+12】大学生Sota苏打​",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s07.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【297+10】失忆男子Lenga伦加",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s08.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【151+11】模特Remi雷米",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s09.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【521p】主角Ace艾斯-体育",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s10.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【676+3】橄榄球Derek德雷克",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s11.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【611p】摔跤手Bryce布莱斯",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s12.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【845+5】排球Yuuto悠斗",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s13.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【876p】游泳Avan阿万",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s14.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【965p】足球Leo雷欧",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s15.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【437+1】篮球Zayne赞因",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s16.webp",
     "hasImg": true,
     "showImg": false
@@ -2486,7 +2486,7 @@ window.PRODUCTS = [
   "goodsId": "1063181689601",
   "title": "绝区零全女14高清全彩无字图包+动态",
   "detail": "规格介绍：\n大部分是ai介意勿拍！高清全彩，风格不一不止封面，\n规格上标的数字即为图数量，有的包含动态，数量不一随机掉落\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 6,
+  "price": 5,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/037_m19.webp",
   "images": [
@@ -2497,98 +2497,98 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【778】艾莲乔",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【644】妮可",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【721】朱鸢",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s03.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【702】星见雅",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s04.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【486】简杜",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s05.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【478】格莉丝",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s06.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【392】安比",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s07.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【477】可琳",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s08.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【234】柏妮斯",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s09.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【342】丽娜",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s10.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【209】玲",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s11.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【425】猫宫",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s12.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【105】青衣",
-    "price": 6,
+    "price": 5,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s13.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【109】珂蕾妲",
-    "price": 6,
+    "price": 5,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/037_s14.webp",
     "hasImg": false,
     "showImg": false
@@ -2602,7 +2602,7 @@ window.PRODUCTS = [
   "goodsId": "1061375411037",
   "title": "露营伙伴游戏全10高质量高清全彩同人",
   "detail": "设计图源文件\n！发纯子压缩包！需要解压！手机上请自备解压软件比如解压专家！\n简介：详细介绍请看图文！bl向,如图包含不同动作及表情，不止封面！\n其他游戏可见主页上新专题下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 7,
+  "price": 6,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/038_m01.webp",
   "images": [
@@ -2626,84 +2626,84 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【1400+11】蛙哥Keitaro男主",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1429+12】狼Yoichi 阳一",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1049+3】浣熊Hiro 广秋叶",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【931+3】虎Taiga大河赤虎",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1568+5】甲虫Natsumi 夏海",
-    "price": 18,
+    "price": 17,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【838+3】兔Hunter亨特",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【774+6】厨师长艾登・弗林",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【861】校长五郎・野村",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【922】教官吉野良树",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1035+3】舞男直人・滨崎",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s11.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【40个】Aiden艾登英文cg视频",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s12_20261126-203737-782-8.webp",
     "hasImg": true,
     "showImg": false
    },
    {
     "name": "颜色:【14个】Goro五郎英文cg视频",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s13_20261126-203740-744-9.webp",
     "hasImg": true,
     "showImg": false
@@ -2716,7 +2716,7 @@ window.PRODUCTS = [
   "goodsId": "1063181141941",
   "title": "FGO命运冠位指定高质量高清全彩精美同人设计",
   "detail": "介绍以图上为准哦\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz\n————————————————",
-  "price": 11,
+  "price": 10,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/039_m04.webp",
   "images": [
@@ -2733,28 +2733,28 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【958p】26.01新-旧剑亚瑟王",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/039_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【568p】吉尔伽美什",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/039_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【898p+2】英灵卫宫A",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/039_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【686p+1】卫宫士郎",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/039_s04.webp",
     "hasImg": true,
     "showImg": true
@@ -2767,7 +2767,7 @@ window.PRODUCTS = [
   "goodsId": "1061375099240",
   "title": "1000+未定事件/簿全4高质量全彩无字图包",
   "detail": "[灯泡]发纯子压缩包！需要解压！手机上请自备解压软件比如解压专家！\n产品规格：\n拍任意规格都赠一\n规格一发全4含赠（1000+），\n规格二夏（109，约0.2g），\n规格三左（156，约0.1g),\n规格四陆（122，约0.1g),\n规格四莫（55，约94m),\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 5,
+  "price": 4,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/040_m01.webp",
   "images": [
@@ -2780,35 +2780,35 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1000+】全4赠1",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/040_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【109】夏彦赠一",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/040_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【122】陆景和赠1",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/040_s03.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【156】左然赠1",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/040_s04.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【55】莫奕赠1",
-    "price": 5,
+    "price": 4,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/040_s05.webp",
     "hasImg": false,
     "showImg": false
@@ -2920,7 +2920,7 @@ window.PRODUCTS = [
   "goodsId": "1061374579402",
   "title": "时光代理人高质量高清全彩精美同人全收录",
   "detail": "介绍以图上为准哦\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 13,
+  "price": 12,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/043_m01.webp",
   "images": [
@@ -2936,14 +2936,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1113p】全6人包",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/043_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【938p】陆程组合全3包",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/043_s02.webp",
     "hasImg": false,
     "showImg": false
@@ -3000,7 +3000,7 @@ window.PRODUCTS = [
   "goodsId": "1061374343564",
   "title": "王者高质量全彩少中字+多无字图包",
   "detail": "共1104p，约20多个人物，少量中字+多无字，部分有水印\n大小：1rar约170m\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 14,
+  "price": 13,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/045_m21.webp",
   "images": [
@@ -3014,7 +3014,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "默认款（详情咨询）",
-    "price": 14,
+    "price": 13,
     "img": "",
     "hasImg": false,
     "showImg": false
@@ -3085,7 +3085,7 @@ window.PRODUCTS = [
   "goodsId": "1061373679798",
   "title": "12月新鬼灭之刃炭治郎猗窝座高质量高清全彩精美同人合",
   "detail": "集\nbl向,详情介绍请看图文！\n其他动漫可见主页上新专题-热门动漫人物合集下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 11,
+  "price": 10,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/047_m01.webp",
   "images": [
@@ -3102,14 +3102,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1190+7】炭治郎",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/047_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【752】猗窝座",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/047_s02.webp",
     "hasImg": true,
     "showImg": true
@@ -3147,7 +3147,7 @@ window.PRODUCTS = [
   "goodsId": "1063180085225",
   "title": "超全LOL英雄联盟高质量高清全彩精美同人设计",
   "detail": "产品介绍（赠品看图上说明）：\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n1.全bl向！参照规格直拍即可！【 】中数字即为图数量，➕后数字为gif/mp4视频数量！\n2.精美高清同人，封面上每个人都是一个合集！包含多款不同造型和表情，不止封面！\n3.画质高清，画风精致！纯子收藏！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 9,
+  "price": 8,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/049_m01.webp",
   "images": [
@@ -3164,154 +3164,154 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1031+11】瑟提",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1211+7】亚索",
-    "price": 16,
+    "price": 15,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【2094+22】莫德凯撒",
-    "price": 20,
+    "price": 19,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1046+5】格雷福斯",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1377+35】沃利贝尔",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1088+3】锤石",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1059+8】杰斯多双城皮",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【812+1】潘森",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【799+6】德莱厄斯",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【677+18】厄斐琉斯",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【505+1】艾克多双城皮",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s11.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【594+9】阿利斯塔",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s12.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【527+16】布隆",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s13.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【484+1】劫+慎",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【384】盖伦",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s15.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【350+3】凯隐",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s16.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【340+4】伊泽瑞尔",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s17.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【311+5】蒙多",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s18.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【307】亚托克斯",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s19.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【279+1】佛耶戈",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s20.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【265+2】塞拉斯",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s21.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【268+1】德莱文",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/049_s22.webp",
     "hasImg": true,
     "showImg": true
@@ -3408,7 +3408,7 @@ window.PRODUCTS = [
   "goodsId": "1061373179853",
   "title": "1000+光/夜全3全彩高质量无字全彩同人设计",
   "detail": "产品规格：\n拍任意规格都赠一\n规格一发全3含赠（1000+），\n规格二萧（410，约0.1g），\n规格三陆（331，约0.2g),\n规格四查（21，约23m),\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 5,
+  "price": 4,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/050_m01.webp",
   "images": [
@@ -3419,28 +3419,28 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1000+】全3赠1",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/050_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【410】萧逸赠1",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/050_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【331】陆沉赠1",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/050_s03.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【21】查理苏赠1",
-    "price": 5,
+    "price": 4,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/050_s04.webp",
     "hasImg": false,
     "showImg": false
@@ -3453,7 +3453,7 @@ window.PRODUCTS = [
   "goodsId": "1063179521932",
   "title": "11月新557枚无限大辰宿高质量高清全彩精美同人设计",
   "detail": "！发子压缩包！需要解压！请自备解压软件比如解压专家！\n1.bl向，如图不同风格混合，共556枚+1动态（无声），约0.8g\n2.画风精致，画质高清！包含不同动作和表情，适合手机电脑收藏！\n3.其他游戏可见主页-人物包分类下/咨询店主\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 14,
+  "price": 13,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/051_m01.webp",
   "images": [
@@ -3465,7 +3465,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "默认款（详情咨询）",
-    "price": 14,
+    "price": 13,
     "img": "",
     "hasImg": false,
     "showImg": false
@@ -3571,7 +3571,7 @@ window.PRODUCTS = [
   "goodsId": "1064121464330",
   "title": "25年11月新1000+深空夏以昼精美高质量高清全彩",
   "detail": "同人设计（有赠品）\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n25年全新，拍任意规格都赠一个深空插画包！\n介绍以图上为准哦，手机/电脑都能用！需要24年的合集可见主页/咨询店主帮找～\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 11,
+  "price": 10,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/055_m01.webp",
   "images": [
@@ -3586,14 +3586,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【516+2】无倾向夏单人",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/055_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【565+11】bl夏",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/055_s02.webp",
     "hasImg": false,
     "showImg": false
@@ -3757,7 +3757,7 @@ window.PRODUCTS = [
   "goodsId": "1063176945453",
   "title": "（有赠品）1000+制作人全5高质量全彩无字图包",
   "detail": "介绍以图上为准哦\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 5,
+  "price": 4,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/059_m30.webp",
   "images": [
@@ -3770,42 +3770,42 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【1000+张】全5人含赠一",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/059_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【494张】白起赠二",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/059_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【109张】李泽言赠二",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/059_s03.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【89枚】凌肖赠一",
-    "price": 6,
+    "price": 5,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/059_s04.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【74枚】周棋洛赠一",
-    "price": 6,
+    "price": 5,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/059_s05.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【45】许墨赠一",
-    "price": 5,
+    "price": 4,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/059_s06.webp",
     "hasImg": false,
     "showImg": false
@@ -3819,7 +3819,7 @@ window.PRODUCTS = [
   "goodsId": "1063176417672",
   "title": "超全原神高质量全彩精美设计素材图源文件",
   "detail": "介绍以图上为准哦！需要其他人物可见主页-上新专题/咨询店主帮找～\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 8,
+  "price": 7,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/060_m01.webp",
   "images": [
@@ -3844,28 +3844,28 @@ window.PRODUCTS = [
    },
    {
     "name": "【320+8】米提亚",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s01_20261229-215019-716-1.webp",
     "hasImg": true,
     "isNew": true
    },
    {
     "name": "【860+20】瓦列里",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s02_20261229-215105-375-2.webp",
     "hasImg": true,
     "isNew": true
    },
    {
     "name": "【890+9】洛恩",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s01_20261209-152603-933-1.webp",
     "hasImg": true,
     "isNew": true
    },
    {
     "name": "颜色:【7月新1059+13】公爵莱欧",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s04.webp",
     "hasImg": true,
     "showImg": true,
@@ -3873,7 +3873,7 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【1181】26.04新艾尔海森",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s02.webp",
     "hasImg": true,
     "showImg": true,
@@ -3881,175 +3881,175 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【1039】9月新一斗",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【554+2】法尔伽",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【234+2】菲林斯",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【636+12】公爵莱欧",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s07_20261126-225937-076-6.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【619+24】达达利亚",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【496+18】钟离",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【453+20】那维莱特",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【636+6】艾尔海森",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s11_20261126-225944-653-7.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【773+17】荒泷一斗",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s12.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【517+27】魈",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s13.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【546+14】欧洛佐",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【753+12】枫原/万叶",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s15.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【420+20+2音】神里绫人",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s16.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【471+21+4音】迪卢克",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s17.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【772+30+2音】散兵",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s18.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【516+2】伊法",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s19.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1060p+18】赛诺",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s20.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1193p+10】基尼奇",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s21.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【852+33】托马",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s22.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1395+32】温迪",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s23.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【595+8】阿贝多",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s24.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【771+11】提纳里",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s25.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【559+3】1月新杜林",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s26.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【857+12】1月新雷泽",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s27.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1575+19】1月新五郎",
-    "price": 18,
+    "price": 17,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s28.webp",
     "hasImg": true,
     "showImg": true
@@ -4063,7 +4063,7 @@ window.PRODUCTS = [
   "goodsId": "1061369895963",
   "title": "超全咒术回战+名侦探柯南高质量高清全彩精美同人设计",
   "detail": "介绍以图上为准哦！需要其他人物可见主页-角色包分类下/咨询店主帮找～\n+bg是只占少量，还是主要是bl的\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 9,
+  "price": 8,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/061_m01.webp",
   "images": [
@@ -4086,126 +4086,126 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【1249+16】虎杖悠仁",
-    "price": 16,
+    "price": 15,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1068+2】伏黑惠",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【882+22】五条悟",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【970+3】伏黑甚尔",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【537+1】夏油杰bl+bg",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【684+11】两面宿傩",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【589+7】七海建人",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【617】bg+bl胀相",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【641p+5】bg+bl乙骨忧太",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【496+2】狗卷棘",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s11.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【252+4】bg+bl真人",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s12.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【489】新一(侦）",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s13.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【504】基徳(侦）",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1163+5】平次(侦）",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s15.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【402】安室透 /零(侦）",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s16.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【417】赤井秀一(侦）",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s17.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【658】京极真(侦）",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s18.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【262】大白松诸等其他共8人(侦）",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s19.webp",
     "hasImg": true,
     "showImg": true
@@ -4218,7 +4218,7 @@ window.PRODUCTS = [
   "goodsId": "1064121432981",
   "title": "11月新天官赐福+魔道祖师高质量高清全彩同人设计合集",
   "detail": "详细介绍请看图文！需要其他合集可见主页/咨询店主帮找～\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 7,
+  "price": 6,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/062_m01.webp",
   "images": [
@@ -4235,14 +4235,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【145+2】天官花+怜",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/062_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【318+6】魔道蓝+羡",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/062_s02.webp",
     "hasImg": false,
     "showImg": false
@@ -4453,7 +4453,7 @@ window.PRODUCTS = [
   "goodsId": "1061367371899",
   "title": "2月新修塔尔克菲伦辛美尔芙莉莲高清全彩精美同人",
   "detail": "！详细介绍请划到底部，翻看说明图！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 9,
+  "price": 8,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/065_m01.webp",
   "images": [
@@ -4470,28 +4470,28 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【40部】菲伦 × 修塔尔克动画",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/065_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1539p】菲伦 × 修塔尔克同人图",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/065_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1394+11】bg芙莉莲×辛美尔",
-    "price": 16,
+    "price": 15,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/065_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【282+1】bl辛美尔+少量修",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/065_s04.webp",
     "hasImg": true,
     "showImg": true
@@ -4504,7 +4504,7 @@ window.PRODUCTS = [
   "goodsId": "1061365251904",
   "title": "王者游戏约32个高质量高清精美设计素材",
   "detail": "！规格介绍及详情，可翻看图上说明。\n！文件为压缩包格式，需自行用解压软件解压（请自备解压工具），不会解压/嫌麻烦勿拍。\n！需要其他素材可见主页分类下/咨询店主。\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 8,
+  "price": 7,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/066_m01.webp",
   "images": [
@@ -4528,77 +4528,77 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【687+2】孙策",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【469p+1】张飞",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【389p】典韦",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【328p】百里守约+玄策2人包",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【306p】亚瑟",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【239p+3】吕布+赵云2人包",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【218p+1】李白张良诸葛亮3人包",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【204p】裴擒虎",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【171p】韩信",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【154p】澜",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s11.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【179p】王者其他英雄混合约18人包",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s12.webp",
     "hasImg": true,
     "showImg": true
@@ -4611,7 +4611,7 @@ window.PRODUCTS = [
   "goodsId": "1063171841372",
   "title": "原神+崩三+崩坏星穹铁道全女8高清全彩无字图包+动",
   "detail": "态\n产品规格介绍：\n大部分是ai介意勿拍！高清全彩，风格不一不止封面，\n规格上标的数字即为图数量，有的包含动态，数量不一随机掉落\n————————————\n！标价直拍！如走v可提供skm\n！人工发货，时间：早9:00-晚23:00，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 7,
+  "price": 6,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/067_m34.webp",
   "images": [
@@ -4626,98 +4626,98 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【412】流萤",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【230】花火",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【248】飞霄",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s03.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【367】灵砂",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s04.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【383】黑天鹅",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s05.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【486】镜流",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s06.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【626】阮梅",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s07.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【1153】卡芙卡",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s08.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【750】荧-原神",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s09.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【355】芙宁娜-原神",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s10.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【221】希诺宁-原神",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s11.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【178】薇塔-崩三",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s12.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【326】大月下-崩三",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s13.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【690】爱莉希雅-崩三",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/067_s14.webp",
     "hasImg": false,
     "showImg": false
@@ -5020,7 +5020,7 @@ window.PRODUCTS = [
   "goodsId": "1063169349629",
   "title": "热门动漫日漫美漫等高清高质量精美设计插画素材",
   "detail": "！规格介绍及详情，可翻看图上说明。\n！文件为压缩包格式，需自行用解压软件解压（请自备解压工具），不会解压/嫌麻烦勿拍。\n！需要其他角色素材可见主页/咨询店主。\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 7,
+  "price": 6,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/076_m01.webp",
   "images": [
@@ -5035,217 +5035,217 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【717+14】阿斯玛-火影",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【758+6】卡卡西-火影",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【220+4】波风水门-火影",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【922+15】格雷-妖尾",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1492+10】拉克萨斯-妖尾",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【918+23】纳兹-妖尾",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【492+2】特拉法尔加罗-海贼王",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1666+14】索隆/佐罗-海贼王",
-    "price": 18,
+    "price": 17,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【836+12】超人克拉克-美漫",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1190+7】炭治郎-鬼灭",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【752】猗窝座-鬼灭",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s11.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1408p】犬夜叉+少量钢牙-犬",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s12.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【417p】殺生丸-犬",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s13.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1311+6】程肖宇-独自升级",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s14.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【236】孙策-代号鸢",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s15.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【243+4】银时-银魂",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s16.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【614】折木奉太郎-冰菓",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s17.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1195】bl劳埃德-过家家",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s18.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【755】bg约尔+劳埃德-过家家",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s19.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【40部】菲伦 × 修塔尔克动画",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s20.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1539p】菲伦 × 修塔尔克同人图",
-    "price": 17,
+    "price": 16,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s21.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【282+1】bl辛+修-葬送",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s22.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1394+11】bg芙×辛-葬送",
-    "price": 16,
+    "price": 15,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s23.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【982】bg猫猫+壬氏-药屋",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s24.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【153】bl壬氏-药屋",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s25.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【537p+19】利威尔-进击",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s26.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【425p】鲁路修·兰佩路基-反叛",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s27.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【371】 保科宗四郎 -怪物8",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s28.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【843+1】高仓健+圆城寺仁-胆大党",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s29.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【793】jinu振宇-猎魔女团",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s30.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【321+14】狐尼克-动物城",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/076_s31.webp",
     "hasImg": true,
     "showImg": true
@@ -5258,7 +5258,7 @@ window.PRODUCTS = [
   "goodsId": "1064114704519",
   "title": "25年11月新深空祁煜鱼精美高质量高清全彩同人收藏",
   "detail": "（有赠品）25年全新，拍任意规格都赠一个深空插画包！\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n介绍以图上为准哦，需要24年的合集可见主页/咨询店主帮找～\n比如解压专家！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 12,
+  "price": 11,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/077_m01.webp",
   "images": [
@@ -5273,14 +5273,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【502+2】无倾向祁单人",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/077_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【497+1】bl向祁",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/077_s02.webp",
     "hasImg": false,
     "showImg": false
@@ -5294,7 +5294,7 @@ window.PRODUCTS = [
   "goodsId": "1061362923132",
   "title": "代号苑孙策高质量高清全彩同人设计",
   "detail": "！发子压缩包！需要解压！请自备解压软件比如解压专家！\n数量：236\n大小：rar约0.25g\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 8,
+  "price": 7,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/078_m01.webp",
   "images": [
@@ -5306,7 +5306,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "默认款（详情咨询）",
-    "price": 8,
+    "price": 7,
     "img": "",
     "hasImg": false,
     "showImg": false
@@ -5321,7 +5321,7 @@ window.PRODUCTS = [
   "goodsId": "1063167985414",
   "title": "25年11月新1200+深空黎深高质量高清全彩同人（",
   "detail": "有赠品）\n25年全新，拍任意规格都赠一个深空插画包！\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n介绍以图上为准哦，手机/电脑通用！需要24年的合集可见主页/咨询店主帮找～\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 13,
+  "price": 12,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/079_m01.webp",
   "images": [
@@ -5337,14 +5337,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【620+11】无倾向黎单人",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/079_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【637+10】bl向黎",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/079_s02.webp",
     "hasImg": false,
     "showImg": false
@@ -5358,7 +5358,7 @@ window.PRODUCTS = [
   "goodsId": "1063168041248",
   "title": "（有赠品）24年恋与深空高质量高清全彩精美同人设计",
   "detail": "拍任意规格都有赠品（加赠是赠同一个人的、全赠是拍下都赠的，赠一就是不含加赠）\n介绍以图上为准哦\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 7,
+  "price": 6,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/080_m01.webp",
   "images": [
@@ -5374,42 +5374,42 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【2000+】全5赠1",
-    "price": 25,
+    "price": 24,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/080_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【1006】秦彻赠2",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/080_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【419】祁煜赠2",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/080_s03.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【252】沈星回赠2",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/080_s04.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【280】黎深赠1",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/080_s05.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【128】夏以昼赠1",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/080_s06.webp",
     "hasImg": false,
     "showImg": false
@@ -5423,7 +5423,7 @@ window.PRODUCTS = [
   "goodsId": "1061361195911",
   "title": "女/神异闻录p5高质量高清全彩精美同人设计",
   "detail": "介绍以图上为准哦\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 8,
+  "price": 7,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/081_m01.webp",
   "images": [
@@ -5435,35 +5435,35 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【742+19】雨宫莲+龙司+吾郎全3",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/081_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【212+7】结城理+鸣上悠+阳介全3",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/081_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【329+8】雨宫莲",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/081_s03.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【300+8】坂本龙司",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/081_s04.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【113+3】明智吾郎",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/081_s05.webp",
     "hasImg": false,
     "showImg": false
@@ -5477,7 +5477,7 @@ window.PRODUCTS = [
   "goodsId": "1062165334890",
   "title": "绝区零高质量高清全彩精美同人设计",
   "detail": "介绍以图上为准哦！需要其他人物可见主页-角色包分类下/咨询店主帮找～\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 6,
+  "price": 5,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/082_m01.webp",
   "images": [
@@ -5492,77 +5492,77 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【9月新895+12】莱特",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【919p+3】狛野真斗",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【4月新361+5】bl向哲",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【538+12】冯·莱卡恩",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【240】浅羽悠真",
-    "price": 8,
+    "price": 7,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【107】雨果",
-    "price": 6,
+    "price": 5,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s06.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【248+2】莱特",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s07.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【476+8v+1a】赛斯·",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s08.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【220+2】比利奇德",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s09.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【206+5】安东·",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s10.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【441+32】bg向哲",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/082_s11.webp",
     "hasImg": true,
     "showImg": true
@@ -5575,7 +5575,7 @@ window.PRODUCTS = [
   "goodsId": "1062165742171",
   "title": "地/狱有什么全6高质量高清全彩精美同人设计",
   "detail": "介绍以图上为准哦\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 10,
+  "price": 9,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/083_m01.webp",
   "images": [
@@ -5585,14 +5585,14 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【455p】全6包",
-    "price": 11,
+    "price": 10,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/083_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【313p】玛门",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/083_s02.webp",
     "hasImg": false,
     "showImg": false
@@ -5606,7 +5606,7 @@ window.PRODUCTS = [
   "goodsId": "1062165130626",
   "title": "10月底新深空秦精美高质量高清全彩同人收藏（有赠品）",
   "detail": "25年全新，拍任意规格都赠一个未上架的深空素材包！\n介绍以图上为准哦，需要24年的合集可见主页/咨询店主帮找～\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 12,
+  "price": 11,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/084_m01.webp",
   "images": [
@@ -5623,21 +5623,21 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【607p】无倾向秦单人",
-    "price": 12,
+    "price": 11,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/084_s01.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【697+6】bl向秦",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/084_s02.webp",
     "hasImg": false,
     "showImg": false
    },
    {
     "name": "颜色:【12】秦英音asmr（偏bg无倾向)",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/084_s03.webp",
     "hasImg": false,
     "showImg": false
@@ -5651,7 +5651,7 @@ window.PRODUCTS = [
   "goodsId": "1062164294815",
   "title": "bg向全3高质量全彩精美同人设计约稿源文件",
   "detail": "介绍请看图！\n！人工发货，时间：早9:00-晚22:30，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 9,
+  "price": 8,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/085_m01.webp",
   "images": [
@@ -5664,21 +5664,21 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【213p】bg秦彻",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/085_s01.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【305p】bg祁煜",
-    "price": 10,
+    "price": 9,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/085_s02.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【139p】bg左然",
-    "price": 9,
+    "price": 8,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/085_s03.webp",
     "hasImg": true,
     "showImg": true
@@ -5848,7 +5848,7 @@ window.PRODUCTS = [
   "goodsId": "1038288765702",
   "title": "露营伙伴教官季游戏全4高质量高清全彩同",
   "detail": "人设计图源文件\n！发子压缩包！需要解压！请自备解压软件比如解压专家！\n简介：详细介绍请看图文！bl向,如图包含不同动作及表情，不止封面！\n其他游戏可见主页上新专题下/咨询店主\n！人工发货，时间：早9:00-晚23:00，上班族看到即回，如有回复/发货不及时请谅解orz",
-  "price": 7,
+  "price": 6,
   "cat": "角色包",
   "cover": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/thumb/090_m10_20261126-203707-398-7.webp",
   "images": [
@@ -5866,42 +5866,42 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【774+6】厨师长艾登・弗林",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/090_s01_20261126-203631-649-5.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【861】校长五郎・野村",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/090_s02_20261126-203638-654-6.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【922】教官吉野良树",
-    "price": 14,
+    "price": 13,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/090_s03.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【1035+3】舞男直人・滨崎",
-    "price": 15,
+    "price": 14,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/090_s04.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【40个】Aiden艾登英文cg视频",
-    "price": 13,
+    "price": 12,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/090_s05.webp",
     "hasImg": true,
     "showImg": true
    },
    {
     "name": "颜色:【14个】Goro五郎英文cg视频",
-    "price": 7,
+    "price": 6,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/090_s06.webp",
     "hasImg": true,
     "showImg": true
