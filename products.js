@@ -1,5 +1,5 @@
 // 商品数据（本地后台导出 2026/12/29 21:58:58）
-window.PRODUCTS_VERSION="20270101081243";
+window.PRODUCTS_VERSION="20270101081642";
 window.PRODUCTS = [
  {
   "id": 2,
@@ -587,7 +587,7 @@ window.PRODUCTS = [
    },
    {
     "name": "颜色:【本子数量】名称（以下带本的是本子）",
-    "price": 1,
+    "price": 0,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/007_s36.webp",
     "hasImg": false,
     "showImg": true
@@ -1783,7 +1783,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【图数量+动画数量】名字(规格说明勿拍)",
-    "price": 1,
+    "price": 0,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/028_s01.webp",
     "hasImg": true,
     "showImg": true
@@ -2329,7 +2329,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【同人图数+动图/视频数】详情介绍看配图",
-    "price": 1,
+    "price": 0,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/035_s01.webp",
     "hasImg": true,
     "showImg": true
@@ -2619,7 +2619,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【同人图数+动画数】人名(规格说明)",
-    "price": 1,
+    "price": 0,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/038_s01.webp",
     "hasImg": true,
     "showImg": true
@@ -3044,7 +3044,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【同人图数量】订阅日期区间(规格说明)",
-    "price": 1,
+    "price": 0,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/046_s01.webp",
     "hasImg": false,
     "showImg": false
@@ -3836,7 +3836,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【同人图数+动画数+音频】人名(规格说明勿拍)",
-    "price": 1,
+    "price": 0,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/060_s01.webp",
     "hasImg": true,
     "showImg": true,
@@ -4079,7 +4079,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【同人图数+动图/视频数】详情介绍看配图",
-    "price": 1,
+    "price": 0,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/061_s01.webp",
     "hasImg": true,
     "showImg": true
@@ -4521,7 +4521,7 @@ window.PRODUCTS = [
   "specs": [
    {
     "name": "颜色:【图数量+动画数量】名字(规格说明勿拍)",
-    "price": 1,
+    "price": 0,
     "img": "https://pub-df20bdf6d05346ef8e373d1f81d43d30.r2.dev/full/066_s01.webp",
     "hasImg": true,
     "showImg": true
